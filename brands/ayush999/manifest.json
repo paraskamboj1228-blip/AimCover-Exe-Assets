@@ -1,0 +1,20 @@
+{
+    "brand": "AYUSH 999",
+    "version": "1.0.0",
+    "exe_version": "1.0.0",
+    "min_exe_version": "1.0.0",
+    "kill_switch": false,
+    "exe_url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/brands/ayush999/Ayush999.exe",
+    "exe_hash": "1b20684dd31bcee544409f7e733c5efb66dfbd3a52efd87cb21d1982ef539834",
+    "files": {
+        "esp": {
+            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/esp.enc",
+            "hash": "3616ed1728d1e608af25c72c480c6d3461c3880b148e66219ac1112111c2f923"
+        },
+        "backend": {
+            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/backend.enc",
+            "hash": "88c20a849c3451ac2b865ce72335f2dea9d37a16b6ca427eef5a905b7670e187"
+        }
+    },
+    "updated_at": "2026-11-19 18:16:43 UTC"
+}

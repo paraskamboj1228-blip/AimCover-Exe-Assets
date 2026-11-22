@@ -8,11 +8,11 @@
     "exe_hash": "17c5da0316f9181f511dccfeb201d066a8823751b5a790e02cd8ad6c0eccf7af",
     "files": {
         "esp": {
-            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/esp.enc",
+            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/esp_v2.enc",
             "hash": "9c03f685b2b8febd704386a6418b153ef4c59799795008ecdad317ab574a0bb7"
         },
         "backend": {
-            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/backend.enc",
+            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/be_v2.enc",
             "hash": "92c13e151e9ac708c82fb131bf6249605ee42ae9d62e494d8e75bdf1c4afa96f"
         }
     },

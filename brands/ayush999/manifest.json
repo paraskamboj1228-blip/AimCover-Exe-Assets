@@ -1,20 +1,10 @@
 {
-    "brand": "AYUSH 999",
     "version": "1.0.1",
     "exe_version": "1.0.1",
-    "min_exe_version": "1.0.1",
-    "kill_switch": false,
-    "exe_url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/brands/ayush999/Ayush999.exe",
-    "exe_hash": "6936c489ad7d5eb0b5b1830133bb7ec5d69dd7baa2989c662bd5f386353ddcd1",
-    "files": {
-        "esp": {
-            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/esp.enc",
-            "hash": "9c03f685b2b8febd704386a6418b153ef4c59799795008ecdad317ab574a0bb7"
-        },
-        "backend": {
-            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/backend.enc",
-            "hash": "92c13e151e9ac708c82fb131bf6249605ee42ae9d62e494d8e75bdf1c4afa96f"
-        }
-    },
-    "updated_at": "2026-11-21 22:22:44 UTC"
+    "min_exe_version": "9.9.9",
+    "kill_switch": true,
+    "exe_url": "",
+    "exe_hash": "",
+    "files": {},
+    "changelog": "AYUSH 999 Channel Suspended"
 }

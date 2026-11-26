@@ -1,0 +1,30 @@
+{
+    "brand": "HELLFIRE CORP",
+    "version": "1.0.3",
+    "exe_version": "1.0.3",
+    "min_exe_version": "1.0.2",
+    "kill_switch": false,
+    "exe_url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/brands/hellfire/HellfireCorp.exe",
+    "exe_hash": "f7b3a35effc953d2c64d952fc8a5f4b9007c18cfca1811160bcda28a6458ef22",
+    "files": {
+        "esp": {
+            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/v102/esp_v2.enc",
+            "hash": "d1439232a02b50042eb09d1aab86723235c70bf0c221b934b420387a8efdb131"
+        },
+        "backend": {
+            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/v102/be_v2.enc",
+            "hash": "9dfe1a2c3fab62a74a0f51b00a7de9a38a58687916dbc6556e32a7ea4bb8c3ae"
+        }
+    },
+    "files_v102": {
+        "esp": {
+            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/v102/esp_v2.enc",
+            "hash": "d1439232a02b50042eb09d1aab86723235c70bf0c221b934b420387a8efdb131"
+        },
+        "backend": {
+            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/v102/be_v2.enc",
+            "hash": "9dfe1a2c3fab62a74a0f51b00a7de9a38a58687916dbc6556e32a7ea4bb8c3ae"
+        }
+    },
+    "updated_at": "2026-11-26 16:07:04 UTC"
+}

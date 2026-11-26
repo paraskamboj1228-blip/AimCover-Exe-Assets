@@ -5,26 +5,26 @@
     "min_exe_version": "1.0.2",
     "kill_switch": false,
     "exe_url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/brands/supreme/SupremeXiters.exe",
-    "exe_hash": "2b6aee8b9f7b157d477e4ab2c8ee3d36e16cf23a06cd64e4396bb9445fae33b9",
+    "exe_hash": "5fd780922193a3368774c494fa9523ae8a7f9a09e029ec52ffcef765e0958da1",
     "files": {
         "esp": {
             "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/v102/esp_v2.enc",
-            "hash": "d1439232a02b50042eb09d1aab86723235c70bf0c221b934b420387a8efdb131"
+            "hash": "126adca6b6f0bcba7c937a1a195aba6bb91779c24bf5fc9f1b703de4c7fede32"
         },
         "backend": {
             "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/v102/be_v2.enc",
-            "hash": "fe9cde908cb36a9356a966ad296e1bef1db7db3204265622b820a9d5b0ad4501"
+            "hash": "9dfe1a2c3fab62a74a0f51b00a7de9a38a58687916dbc6556e32a7ea4bb8c3ae"
         }
     },
     "files_v102": {
         "esp": {
             "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/v102/esp_v2.enc",
-            "hash": "d1439232a02b50042eb09d1aab86723235c70bf0c221b934b420387a8efdb131"
+            "hash": "126adca6b6f0bcba7c937a1a195aba6bb91779c24bf5fc9f1b703de4c7fede32"
         },
         "backend": {
             "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/v102/be_v2.enc",
-            "hash": "fe9cde908cb36a9356a966ad296e1bef1db7db3204265622b820a9d5b0ad4501"
+            "hash": "9dfe1a2c3fab62a74a0f51b00a7de9a38a58687916dbc6556e32a7ea4bb8c3ae"
         }
     },
-    "updated_at": "2026-11-26 17:01:34 UTC"
+    "updated_at": "2026-11-26 17:56:39 UTC"
 }

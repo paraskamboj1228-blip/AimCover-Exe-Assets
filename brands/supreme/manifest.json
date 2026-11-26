@@ -1,20 +1,30 @@
 {
     "brand": "SUPREME XITERS",
-    "version": "1.0.1",
-    "exe_version": "1.0.1",
-    "min_exe_version": "1.0.1",
+    "version": "1.0.3",
+    "exe_version": "1.0.3",
+    "min_exe_version": "1.0.2",
     "kill_switch": false,
     "exe_url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/brands/supreme/SupremeXiters.exe",
-    "exe_hash": "17c5da0316f9181f511dccfeb201d066a8823751b5a790e02cd8ad6c0eccf7af",
+    "exe_hash": "165977cd972b72435567af0580564d8ed849cbd3a5588eb267300c8f1b008210",
     "files": {
         "esp": {
-            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/esp_v2.enc",
-            "hash": "9c03f685b2b8febd704386a6418b153ef4c59799795008ecdad317ab574a0bb7"
+            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/v102/esp_v2.enc",
+            "hash": "d1439232a02b50042eb09d1aab86723235c70bf0c221b934b420387a8efdb131"
         },
         "backend": {
-            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/be_v2.enc",
-            "hash": "92c13e151e9ac708c82fb131bf6249605ee42ae9d62e494d8e75bdf1c4afa96f"
+            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/v102/be_v2.enc",
+            "hash": "9dfe1a2c3fab62a74a0f51b00a7de9a38a58687916dbc6556e32a7ea4bb8c3ae"
         }
     },
-    "updated_at": "2026-11-21 22:22:33 UTC"
+    "files_v102": {
+        "esp": {
+            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/v102/esp_v2.enc",
+            "hash": "d1439232a02b50042eb09d1aab86723235c70bf0c221b934b420387a8efdb131"
+        },
+        "backend": {
+            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/v102/be_v2.enc",
+            "hash": "9dfe1a2c3fab62a74a0f51b00a7de9a38a58687916dbc6556e32a7ea4bb8c3ae"
+        }
+    },
+    "updated_at": "2026-11-26 16:06:47 UTC"
 }

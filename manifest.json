@@ -9,7 +9,7 @@
     "files": {
         "esp": {
             "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/v102/esp_v2.enc",
-            "hash": "4c0e8c6fe7a9038e3b2b9c8bae53cbb7aa540a99a2ce60b412a1a56fbdd9f84a"
+            "hash": "9f6d831a9f8b165cd6bf0537a87e93d7baf3c2960b9e2291b62aeef444fc3b71"
         },
         "backend": {
             "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/v102/be_v2.enc",
@@ -19,12 +19,12 @@
     "files_v102": {
         "esp": {
             "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/v102/esp_v2.enc",
-            "hash": "4c0e8c6fe7a9038e3b2b9c8bae53cbb7aa540a99a2ce60b412a1a56fbdd9f84a"
+            "hash": "9f6d831a9f8b165cd6bf0537a87e93d7baf3c2960b9e2291b62aeef444fc3b71"
         },
         "backend": {
             "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/v102/be_v2.enc",
             "hash": "fe9cde908cb36a9356a966ad296e1bef1db7db3204265622b820a9d5b0ad4501"
         }
     },
-    "updated_at": "2026-11-26 18:16:51 UTC"
+    "updated_at": "2026-11-26 18:24:47 UTC"
 }

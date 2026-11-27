@@ -1,30 +1,20 @@
 {
     "brand": "UNK AIM COVER",
-    "version": "1.0.3",
-    "exe_version": "1.0.3",
-    "min_exe_version": "1.0.2",
+    "version": "1.0.4",
+    "exe_version": "1.0.4",
+    "min_exe_version": "1.0.4",
     "kill_switch": false,
     "exe_url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/UnkAimCover.exe",
-    "exe_hash": "f1f44f9a1ec0c9369ccb3bc8ba1cef2543b11653fcbaac843179983b2af5fb10",
+    "exe_hash": "cf7a7dae6abd0d680c1550d59b555b0a527fc8a76cb5efbb44481f0c85a7143d",
     "files": {
         "esp": {
-            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/v102/esp_v2.enc",
-            "hash": "e7920d2d6cc02037c06e732d93242463c9d53ad36c6cb05e0bfe600bed5cfc4f"
+            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/esp_v2.enc",
+            "hash": "f1c1645b152346cbc68a6c4c22c0ed54cb71110182f2b9c6ba8c17a127c11979"
         },
         "backend": {
-            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/v102/be_v2.enc",
-            "hash": "fe9cde908cb36a9356a966ad296e1bef1db7db3204265622b820a9d5b0ad4501"
+            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/be_v2.enc",
+            "hash": "74b037d5568559af3bd0142cee728ec8a51afb8d972635b31699fb9a4cf842d3"
         }
     },
-    "files_v102": {
-        "esp": {
-            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/v102/esp_v2.enc",
-            "hash": "e7920d2d6cc02037c06e732d93242463c9d53ad36c6cb05e0bfe600bed5cfc4f"
-        },
-        "backend": {
-            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/v102/be_v2.enc",
-            "hash": "fe9cde908cb36a9356a966ad296e1bef1db7db3204265622b820a9d5b0ad4501"
-        }
-    },
-    "updated_at": "2026-11-26 19:06:19 UTC"
+    "updated_at": "2026-11-27 06:44:11 UTC"
 }

@@ -5,7 +5,7 @@
     "min_exe_version": "1.0.4",
     "kill_switch": false,
     "exe_url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/brands/hellfire/HelFireCorp.exe",
-    "exe_hash": "bdb983e237f1659870ba7c733f3f57e9ff6e7317d2aeda3411d7feb1f4d62c27",
+    "exe_hash": "5a97864bb42856534b2c424492c1fbe9a940edc851093e5a5772f4b56ba69297",
     "files": {
         "esp": {
             "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/esp_v2.enc",
@@ -16,5 +16,5 @@
             "hash": "74b037d5568559af3bd0142cee728ec8a51afb8d972635b31699fb9a4cf842d3"
         }
     },
-    "updated_at": "2026-11-27 06:59:28 UTC"
+    "updated_at": "2026-11-27 08:22:35 UTC"
 }

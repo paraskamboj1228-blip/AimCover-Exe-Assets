@@ -5,7 +5,7 @@
     "min_exe_version": "1.0.6",
     "kill_switch": false,
     "exe_url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/UnkAimCover.exe",
-    "exe_hash": "9bc9341d72e6c08bc2c22fda5809017548644b9801b1173037fa524a86696ae5",
+    "exe_hash": "84b57bad4569f68552172864a139efd5c138f3a6e39a16ec8dcc378a7ccfa240",
     "files": {
         "esp": {
             "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/esp_v2.enc",
@@ -16,5 +16,5 @@
             "hash": "51d2afd5e19850f93ffbabec745ebbd9916687819659e6762fd6d32f60c3de0f"
         }
     },
-    "updated_at": "2026-12-02 08:10:48 UTC"
+    "updated_at": "2026-12-02 08:14:11 UTC"
 }

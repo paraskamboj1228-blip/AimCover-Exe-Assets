@@ -1,20 +1,20 @@
 {
     "brand": "UNK AIM COVER",
-    "version": "1.0.8",
-    "exe_version": "1.0.8",
-    "min_exe_version": "1.0.8",
+    "version": "1.0.9",
+    "exe_version": "1.0.9",
+    "min_exe_version": "1.0.9",
     "kill_switch": false,
     "exe_url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/UnkAimCover.exe",
-    "exe_hash": "7155c4f5fe6c6d6b61c1e978d7d4aae807f3a8187f0fc63d90e757c87b93bf49",
+    "exe_hash": "562d2220fb3eb088c4b69c35827f835372c0e94c89562a0590acc2a1fa327de0",
     "files": {
         "esp": {
             "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/esp_v2.enc",
-            "hash": "29d2585fa328d714cc47b7aee92bdc35adf480a643c9d50305ed1662ec0ce329"
+            "hash": "714fb119b29f8e352ddcf5dd445d98c2fae282c27c2ad2e9a8aacb57a808e015"
         },
         "backend": {
             "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/be_v2.enc",
-            "hash": "5a058a3e9e03ad4b68a6cb3119cac369f293bf8c30a01ffc349c51d854b23dad"
+            "hash": "eb47fd50c8a2eb74df7c588951fc93697092354acb3cc1db135a086058e9d452"
         }
     },
-    "updated_at": "2026-12-06 08:01:53 UTC"
+    "updated_at": "2026-12-07 00:58:20 UTC"
 }

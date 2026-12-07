@@ -5,7 +5,7 @@
     "min_exe_version": "1.0.9",
     "kill_switch": false,
     "exe_url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/brands/shivam/ShivamCheatsPremium.exe",
-    "exe_hash": "32d18fc5571d91c55c5e8fa75db3506bedef2e6ed5f9047f0a3942cdb828a4c9",
+    "exe_hash": "e176841638e84cd0dba7d3bbadfd603ebed8ecb3507f5bc2ce2e93dca4ec5f55",
     "files": {
         "esp": {
             "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/esp_v2.enc",
@@ -16,5 +16,5 @@
             "hash": "eb47fd50c8a2eb74df7c588951fc93697092354acb3cc1db135a086058e9d452"
         }
     },
-    "updated_at": "2026-12-07 01:03:56 UTC"
+    "updated_at": "2026-12-07 01:47:46 UTC"
 }

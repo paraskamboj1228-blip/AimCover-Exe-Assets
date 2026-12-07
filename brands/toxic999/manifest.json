@@ -1,20 +1,20 @@
 {
     "brand": "TOXIC 999",
-    "version": "1.0.8",
-    "exe_version": "1.0.8",
-    "min_exe_version": "1.0.8",
+    "version": "1.0.9",
+    "exe_version": "1.0.9",
+    "min_exe_version": "1.0.9",
     "kill_switch": false,
     "exe_url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/brands/toxic999/Toxic999.exe",
-    "exe_hash": "86981cb69557571528d4178dc73fc391c21a33ca0643c6c69ec9a8783c886cfa",
+    "exe_hash": "a616e4e4c5ab4588892d8a8600c2c46453db8b9839d27243b4071902c72b2dbd",
     "files": {
         "esp": {
-            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/esp_v3.enc",
-            "hash": "4fe0d10fb1cd73bf29030883e5beb11ce81805942f5f54ac471cc5e0d9287b72"
+            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/esp_v2.enc",
+            "hash": "714fb119b29f8e352ddcf5dd445d98c2fae282c27c2ad2e9a8aacb57a808e015"
         },
         "backend": {
             "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/be_v2.enc",
-            "hash": "5a058a3e9e03ad4b68a6cb3119cac369f293bf8c30a01ffc349c51d854b23dad"
+            "hash": "eb47fd50c8a2eb74df7c588951fc93697092354acb3cc1db135a086058e9d452"
         }
     },
-    "updated_at": "2026-12-06 13:38:55 UTC"
+    "updated_at": "2026-12-07 01:02:56 UTC"
 }

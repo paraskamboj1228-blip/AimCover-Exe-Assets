@@ -1,11 +1,11 @@
 {
     "brand": "SUPREME XITERS",
-    "version": "1.1.0.1",
-    "exe_version": "1.1.0.1",
-    "min_exe_version": "1.1.0.1",
+    "version": "1.1.0.2",
+    "exe_version": "1.1.0.2",
+    "min_exe_version": "1.1.0.2",
     "kill_switch": false,
     "exe_url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/brands/supreme/SupremeXiters.exe",
-    "exe_hash": "6d468b2e60507f3a04f26bbf455e356635c54c2e92940ac64073a0bc09e91686",
+    "exe_hash": "a6dcb4194b015adaf770e63f2a83c1b5973484a4225b9ce485aa93e994ce0435",
     "files": {
         "esp": {
             "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/esp_v2.enc",
@@ -16,5 +16,5 @@
             "hash": "f717cb7790f190c507526299c7d5914eaec2fcac84d757bb30d47795ce329134"
         }
     },
-    "updated_at": "2026-12-09 10:17:26 UTC"
+    "updated_at": "2026-12-10 14:00:55 UTC"
 }

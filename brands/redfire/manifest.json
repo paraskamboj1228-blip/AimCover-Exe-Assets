@@ -1,20 +1,20 @@
 {
     "brand": "RED FIRE",
-    "version": "1.1.0.4",
-    "exe_version": "1.1.0.4",
-    "min_exe_version": "1.1.0.4",
+    "version": "1.1.0.5",
+    "exe_version": "1.1.0.5",
+    "min_exe_version": "1.1.0.5",
     "kill_switch": false,
     "exe_url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/brands/redfire/RedFire.exe",
-    "exe_hash": "aa835d67fccb5565d4e45fa614217b4a378103f065a4003ef2c6fc513cbcb3d5",
+    "exe_hash": "9759fbf6f97fbee57ee29c3b67e56906761e79bcf3e70a069d21d85cb72c446f",
     "files": {
         "esp": {
             "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/esp_v2.enc",
-            "hash": "169763583bc6c02088fa1609b7550ab6eff49d557a704ad64182e1f613bf6f8a"
+            "hash": "4c211628bfafb4376887248928562fb64065fa74ab15e1e06f6f3f45778d82a1"
         },
         "backend": {
             "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/be_v2.enc",
             "hash": "f717cb7790f190c507526299c7d5914eaec2fcac84d757bb30d47795ce329134"
         }
     },
-    "updated_at": "2026-12-11 14:43:11 UTC"
+    "updated_at": "2026-12-11 15:56:18 UTC"
 }

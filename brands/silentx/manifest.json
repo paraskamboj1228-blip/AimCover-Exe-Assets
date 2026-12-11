@@ -1,20 +1,20 @@
 {
     "brand": "SILENT X NIGHT",
-    "version": "1.1.0.4",
-    "exe_version": "1.1.0.4",
-    "min_exe_version": "1.1.0.4",
+    "version": "1.1.0.5",
+    "exe_version": "1.1.0.5",
+    "min_exe_version": "1.1.0.5",
     "kill_switch": false,
     "exe_url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/brands/silentx/Silent%20x%20Night.exe",
-    "exe_hash": "b2cab5c37c9729c0ede75a0ac5a41ef52b48a31bd41a4545b721125af56faec5",
+    "exe_hash": "dbca77074352aace3c16a9e5a1f25898d75d9f0af44fed1895d754e838c6559a",
     "files": {
         "esp": {
             "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/esp_v2.enc",
-            "hash": "169763583bc6c02088fa1609b7550ab6eff49d557a704ad64182e1f613bf6f8a"
+            "hash": "4c211628bfafb4376887248928562fb64065fa74ab15e1e06f6f3f45778d82a1"
         },
         "backend": {
             "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/be_v2.enc",
             "hash": "f717cb7790f190c507526299c7d5914eaec2fcac84d757bb30d47795ce329134"
         }
     },
-    "updated_at": "2026-12-11 14:36:56 UTC"
+    "updated_at": "2026-12-11 15:49:24 UTC"
 }

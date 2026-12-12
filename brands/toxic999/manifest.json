@@ -1,11 +1,11 @@
 {
     "brand": "TOXIC 999",
-    "version": "1.1.0.8",
-    "exe_version": "1.1.0.8",
-    "min_exe_version": "1.1.0.8",
+    "version": "1.1.0.9",
+    "exe_version": "1.1.0.9",
+    "min_exe_version": "1.1.0.9",
     "kill_switch": false,
     "exe_url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/brands/toxic999/Toxic999.exe",
-    "exe_hash": "14a97d3a4b1f14cc1fefa872153f38d66ebf3f0e5097462ff2288b6fac0b0366",
+    "exe_hash": "939d4ec4b83875b3fc1fa5ab56d7546972840b22102772ec0b51462619751219",
     "files": {
         "esp": {
             "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/esp_v2.enc",
@@ -36,5 +36,5 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-12 18:43:18 UTC"
+    "updated_at": "2026-12-12 19:15:56 UTC"
 }

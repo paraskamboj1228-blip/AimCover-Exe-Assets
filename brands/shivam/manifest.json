@@ -1,11 +1,11 @@
 {
     "brand": "SHIVAM CHEATS PREMIUM",
-    "version": "1.1.0.6",
-    "exe_version": "1.1.0.6",
-    "min_exe_version": "1.1.0.6",
+    "version": "1.1.0.7",
+    "exe_version": "1.1.0.7",
+    "min_exe_version": "1.1.0.7",
     "kill_switch": false,
     "exe_url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/brands/shivam/ShivamCheatsPremium.exe",
-    "exe_hash": "ea963dcf194af0055d87e915e0c3a062a3125286feb1626311f9c51c89dd46a6",
+    "exe_hash": "20e7a758b8ad73d523605c2c7386df5cd3dbd8e33afe1ce42af5882188bdfce6",
     "files": {
         "esp": {
             "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/esp_v2.enc",
@@ -36,5 +36,5 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-12 17:48:17 UTC"
+    "updated_at": "2026-12-12 18:12:46 UTC"
 }

@@ -1,11 +1,11 @@
 {
     "brand": "RSM VELOURA",
-    "version": "1.1.0.6",
-    "exe_version": "1.1.0.6",
-    "min_exe_version": "1.1.0.6",
+    "version": "1.1.0.7",
+    "exe_version": "1.1.0.7",
+    "min_exe_version": "1.1.0.7",
     "kill_switch": false,
     "exe_url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/brands/rsmveloura/RsmVeloura.exe",
-    "exe_hash": "ce8bb76a7d2b661a74ede5dc171c6d63501a55e7965622fee3ca02adb6adc113",
+    "exe_hash": "3c2e6eab6c04d3154acf41f1e981d147e55997ce1896fdebae2817eabdfc2f2a",
     "files": {
         "esp": {
             "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/esp_v2.enc",
@@ -36,5 +36,5 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-12 17:51:24 UTC"
+    "updated_at": "2026-12-12 18:15:02 UTC"
 }

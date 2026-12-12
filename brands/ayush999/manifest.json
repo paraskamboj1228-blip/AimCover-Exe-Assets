@@ -1,20 +1,40 @@
 {
     "brand": "AYUSH 999",
-    "version": "1.1.0.5",
-    "exe_version": "1.1.0.5",
-    "min_exe_version": "1.1.0.5",
+    "version": "1.1.0.6",
+    "exe_version": "1.1.0.6",
+    "min_exe_version": "1.1.0.6",
     "kill_switch": false,
     "exe_url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/brands/ayush999/Ayush%20999%20Aimcover.exe",
-    "exe_hash": "9811c9e5d87d558d08e52e07908de76b921e34bcf9e4fbd8d0f6a656bf1a4831",
+    "exe_hash": "2b7bbd949b85db410bb048d66787b735dead19ca7cfb0d61a1fb27b554f30e02",
     "files": {
         "esp": {
             "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/esp_v2.enc",
-            "hash": "4c211628bfafb4376887248928562fb64065fa74ab15e1e06f6f3f45778d82a1"
+            "hash": "d7bff4dcddc81980798a8f14bfcda22b9a8eec4db9e66799216cc49720261e2a"
         },
         "backend": {
             "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/be_v2.enc",
-            "hash": "f717cb7790f190c507526299c7d5914eaec2fcac84d757bb30d47795ce329134"
+            "hash": "2c147f249d7ff86d9b45622d7062ae7935b1b5ea6748937516ab95694b33ecdf"
+        },
+        "backend64": {
+            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/be64_v2.enc",
+            "hash": "69b87b468d862a57d927daf203edde59b1796f988ac8ed8e59a6004f5171582a"
+        },
+        "inj32": {
+            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/inj32_v2.enc",
+            "hash": "f9b59be2019d37ea933c1eda0a6c15144dc2d00763c391c15542be7dc542d848"
+        },
+        "inj64": {
+            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/inj64_v2.enc",
+            "hash": "bb27fc47511d46fae43de96d7520e1fef96e2933c139ed1e973109380878cb82"
+        },
+        "inj64_arm64": {
+            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/inj64a_v2.enc",
+            "hash": "b3805a28e85100fcccd49b46f755c1cab885bc7fc76489fc67306713fda1b1c7"
+        },
+        "ui": {
+            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/ui_v2.enc",
+            "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-11 15:48:25 UTC"
+    "updated_at": "2026-12-12 17:35:04 UTC"
 }

@@ -1,11 +1,11 @@
 {
     "brand": "PRIME ERAA - WINEBERRY",
-    "version": "1.1.0.8",
-    "exe_version": "1.1.0.8",
-    "min_exe_version": "1.1.0.8",
+    "version": "1.1.0.9",
+    "exe_version": "1.1.0.9",
+    "min_exe_version": "1.1.0.9",
     "kill_switch": false,
     "exe_url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/brands/primeera/Prime%20Era%20Wineberry.exe",
-    "exe_hash": "ac600acd26bfa82a4332e7deb54bfa25a6c1ac58485d7a48c843e198218e7540",
+    "exe_hash": "8cc3023253b85dcc6ac0a71893ea1f231b1ff656f1cea85bfb34f2557aadb1d0",
     "files": {
         "esp": {
             "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/esp_v2.enc",
@@ -36,5 +36,5 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-12 18:40:22 UTC"
+    "updated_at": "2026-12-12 19:13:19 UTC"
 }

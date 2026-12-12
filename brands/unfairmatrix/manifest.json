@@ -1,11 +1,11 @@
 {
     "brand": "UNFAIR MATRIX",
-    "version": "1.1.0.7",
-    "exe_version": "1.1.0.7",
-    "min_exe_version": "1.1.0.7",
+    "version": "1.1.0.8",
+    "exe_version": "1.1.0.8",
+    "min_exe_version": "1.1.0.8",
     "kill_switch": false,
     "exe_url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/brands/unfairmatrix/UnfairMatrix.exe",
-    "exe_hash": "e267163e72a8da66378cac20aea0c9ce8324724aaf310ffd89215fd282816d58",
+    "exe_hash": "638dedaa570bd95b941d9beaf4f8b4d939357668a2f983f9bb5d47a50d2db35f",
     "files": {
         "esp": {
             "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/esp_v2.enc",
@@ -13,11 +13,11 @@
         },
         "backend": {
             "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/be_v2.enc",
-            "hash": "2c147f249d7ff86d9b45622d7062ae7935b1b5ea6748937516ab95694b33ecdf"
+            "hash": "bb370bdc83dd022e41faa63ee74477355550f68178852e71eddf3897d79cbc75"
         },
         "backend64": {
             "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "69b87b468d862a57d927daf203edde59b1796f988ac8ed8e59a6004f5171582a"
+            "hash": "60ecf8934eaf037abff288c5ae7535de4d766db0e12ba812dee7f51177d33894"
         },
         "inj32": {
             "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/inj32_v2.enc",
@@ -36,5 +36,5 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-12 18:18:40 UTC"
+    "updated_at": "2026-12-12 18:50:50 UTC"
 }

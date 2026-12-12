@@ -1,11 +1,11 @@
 {
     "brand": "RSM VELOURA",
-    "version": "1.1.0.9",
-    "exe_version": "1.1.0.9",
-    "min_exe_version": "1.1.0.9",
+    "version": "1.1.0.10",
+    "exe_version": "1.1.0.10",
+    "min_exe_version": "1.1.0.10",
     "kill_switch": false,
     "exe_url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/brands/rsmveloura/RsmVeloura.exe",
-    "exe_hash": "009120ec48fde026d6861f5fb4710e9646fee51d0ad42e770e0636d48334263e",
+    "exe_hash": "7c4ff32f91de3f0bda0ff05e51cd10ba315e4961081894825ca747730fae3a09",
     "files": {
         "esp": {
             "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/esp_v2.enc",
@@ -13,11 +13,11 @@
         },
         "backend": {
             "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/be_v2.enc",
-            "hash": "bb370bdc83dd022e41faa63ee74477355550f68178852e71eddf3897d79cbc75"
+            "hash": "401811d0add0232ede9b76e10b749a17b5a835a5df255a087742889d5cd60d9d"
         },
         "backend64": {
             "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "60ecf8934eaf037abff288c5ae7535de4d766db0e12ba812dee7f51177d33894"
+            "hash": "f0eace54982645024ad6dd16f064f86ac433a32a31e941326f555ff16ad3ae16"
         },
         "inj32": {
             "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/inj32_v2.enc",
@@ -36,5 +36,5 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-12 19:20:33 UTC"
+    "updated_at": "2026-12-12 21:02:53 UTC"
 }

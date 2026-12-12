@@ -1,0 +1,20 @@
+{
+    "brand":  "UNFAIR MATRIX",
+    "version":  "1.1.0.6",
+    "exe_version":  "1.1.0.6",
+    "min_exe_version":  "1.1.0.6",
+    "kill_switch":  false,
+    "exe_url":  "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/brands/unfairmatrix/UnfairMatrix.exe",
+    "exe_hash":  "28ccfda93b1078a5aeb5f5591a3cd6aacfbc33c392feb7e601db5c8a682cb4bd",
+    "files":  {
+                  "esp":  {
+                              "url":  "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/esp_v2.enc",
+                              "hash":  "4c211628bfafb4376887248928562fb64065fa74ab15e1e06f6f3f45778d82a1"
+                          },
+                  "backend":  {
+                                  "url":  "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/be_v2.enc",
+                                  "hash":  "f717cb7790f190c507526299c7d5914eaec2fcac84d757bb30d47795ce329134"
+                              }
+              },
+    "updated_at":  "2026-12-12 17:22:23 UTC"
+}

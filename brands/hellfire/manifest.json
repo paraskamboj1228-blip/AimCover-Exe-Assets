@@ -1,23 +1,23 @@
 {
     "brand": "HELLFIRE CORP",
-    "version": "1.1.1",
-    "exe_version": "1.1.1",
-    "min_exe_version": "1.1.1",
+    "version": "1.1.1.1",
+    "exe_version": "1.1.1.1",
+    "min_exe_version": "1.1.1.1",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/hellfire/HellFire%20AimCover.exe",
-    "exe_hash": "5388309025da2fd22f59b29b5837f7df02b8112356d562ce58bbf6792d141910",
+    "exe_hash": "8ba1a723a56ec2dc0b63da6b041e89cc7c9048caa3b1ca8a199d334f5b74a919",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
-            "hash": "d1b8cdb1bfb12914853992a1c724d3f08cf76cd948b91fdfe7b22848af4a5dca"
+            "hash": "4f5c18ff2b0ba42696ec5b58197ab6648269e97a9ad5686749346f4b8fd81b5a"
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "d78e72be0fad3fb3817ab4b744f5158ec9b4d2e2fd9201af96390baf3c44afcc"
+            "hash": "e59b8e44538eb5d1e5fde74a538ecda769f0d1a04167f2274da4c5de348693bb"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "53405f7bb9e4212885b12e15f851358cd60e512f3ad8109f4edf5dd7fbc4b256"
+            "hash": "a365f36a5ef172054fee8033b3995c39afd12f6a4fd030cb1197c00a20d0cec8"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -25,18 +25,18 @@
         },
         "inj64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj64_v2.enc",
-            "hash": "bb27fc47511d46fae43de96d7520e1fef96e2933c139ed1e973109380878cb82"
+            "hash": "c0ebedceb361d3d93e4edaaa7915cf9fcd3fec74b2ecb74d6103028d532d2eaf"
         },
         "inj64_arm64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj64a_v2.enc",
-            "hash": "b3805a28e85100fcccd49b46f755c1cab885bc7fc76489fc67306713fda1b1c7"
+            "hash": "7ccbad5f52dc16b6303c7ba94678261564989488d2a1726b1a5c17ec0ff95d14"
         },
         "ui": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/ui_v2.enc",
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-16 15:33:24 UTC",
-    "hmac": "14fab2c18ad8f508c1364eaa25b9cd94baa6374949fc3b96902619422d0fc76a",
-    "ecdsa_sig": "f91986a92560e059e28039007a57570320ded446fb7bbe898c69a6fcfb567fa3e578325ccbeb91859773e089de3027e149b4968369fae649c0de774364e36976"
+    "updated_at": "2026-12-16 23:49:08 UTC",
+    "hmac": "2528437695852e3b9b14e8884c8f35871e0327c1b3b10fdb978394cafb87e1a3",
+    "ecdsa_sig": "aeabb08b235cb00fff6799b4f847d73fe94c85f11c5e465c1bbd7654573e9f8e32aabd0415c42a6d35b9611c6b39ac7488bb6650237cf762017901ded5ef5967"
 }

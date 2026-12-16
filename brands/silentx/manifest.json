@@ -1,40 +1,42 @@
 {
     "brand": "SILENT X NIGHT",
-    "version": "1.1.0.10",
-    "exe_version": "1.1.0.10",
-    "min_exe_version": "1.1.0.10",
+    "version": "1.1.1",
+    "exe_version": "1.1.1",
+    "min_exe_version": "1.1.1",
     "kill_switch": false,
-    "exe_url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/brands/silentx/Silent%20x%20Night.exe",
-    "exe_hash": "8fd022d2e0ad8b9cc09056c6830b9bb3c8c8d11890df0707004c73508b4fb041",
+    "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/silentx/Silent%20x%20Night.exe",
+    "exe_hash": "38c6d2d932fef3b7deefb95171108167432543dc18635f163fc89d7d27426f0a",
     "files": {
         "esp": {
-            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/esp_v2.enc",
-            "hash": "d7bff4dcddc81980798a8f14bfcda22b9a8eec4db9e66799216cc49720261e2a"
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
+            "hash": "d1b8cdb1bfb12914853992a1c724d3f08cf76cd948b91fdfe7b22848af4a5dca"
         },
         "backend": {
-            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/be_v2.enc",
-            "hash": "401811d0add0232ede9b76e10b749a17b5a835a5df255a087742889d5cd60d9d"
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
+            "hash": "d78e72be0fad3fb3817ab4b744f5158ec9b4d2e2fd9201af96390baf3c44afcc"
         },
         "backend64": {
-            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "f0eace54982645024ad6dd16f064f86ac433a32a31e941326f555ff16ad3ae16"
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
+            "hash": "53405f7bb9e4212885b12e15f851358cd60e512f3ad8109f4edf5dd7fbc4b256"
         },
         "inj32": {
-            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/inj32_v2.enc",
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
             "hash": "f9b59be2019d37ea933c1eda0a6c15144dc2d00763c391c15542be7dc542d848"
         },
         "inj64": {
-            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/inj64_v2.enc",
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj64_v2.enc",
             "hash": "bb27fc47511d46fae43de96d7520e1fef96e2933c139ed1e973109380878cb82"
         },
         "inj64_arm64": {
-            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/inj64a_v2.enc",
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj64a_v2.enc",
             "hash": "b3805a28e85100fcccd49b46f755c1cab885bc7fc76489fc67306713fda1b1c7"
         },
         "ui": {
-            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/ui_v2.enc",
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/ui_v2.enc",
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-12 20:55:14 UTC"
+    "updated_at": "2026-12-16 15:31:11 UTC",
+    "hmac": "3f9e56a2411c4d5238b3ef956cbd0fa35ada230c4b45e6a6f800c4cf58c5453b",
+    "ecdsa_sig": "3bf87989c78bbb109c314690b6f138da7fddd156cc16bbe36b7acac22f55670a6caef667cc6fa34ab048070302856d6e81de1e46af8df37e3c57bcb9c19e70d0"
 }

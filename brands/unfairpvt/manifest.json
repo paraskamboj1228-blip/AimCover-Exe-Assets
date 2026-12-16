@@ -1,0 +1,42 @@
+{
+    "brand": "UNFAIR PVT",
+    "version": "1.1.1",
+    "exe_version": "1.1.1",
+    "min_exe_version": "1.1.1",
+    "kill_switch": false,
+    "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/unfairpvt/UnfairPvt.exe",
+    "exe_hash": "0751b4647bb5f0db7e566d4b70da658a5a1f291aed92891a5a040d563caa92bd",
+    "files": {
+        "esp": {
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
+            "hash": "d1b8cdb1bfb12914853992a1c724d3f08cf76cd948b91fdfe7b22848af4a5dca"
+        },
+        "backend": {
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
+            "hash": "d78e72be0fad3fb3817ab4b744f5158ec9b4d2e2fd9201af96390baf3c44afcc"
+        },
+        "backend64": {
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
+            "hash": "53405f7bb9e4212885b12e15f851358cd60e512f3ad8109f4edf5dd7fbc4b256"
+        },
+        "inj32": {
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
+            "hash": "f9b59be2019d37ea933c1eda0a6c15144dc2d00763c391c15542be7dc542d848"
+        },
+        "inj64": {
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj64_v2.enc",
+            "hash": "bb27fc47511d46fae43de96d7520e1fef96e2933c139ed1e973109380878cb82"
+        },
+        "inj64_arm64": {
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj64a_v2.enc",
+            "hash": "b3805a28e85100fcccd49b46f755c1cab885bc7fc76489fc67306713fda1b1c7"
+        },
+        "ui": {
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/ui_v2.enc",
+            "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
+        }
+    },
+    "updated_at": "2026-12-16 15:47:21 UTC",
+    "hmac": "1e90c242a4cd412b4b99d3b89b3a7dca12ebadc337181f7d6bb792e7fde99bab",
+    "ecdsa_sig": "069dc69c6f41a3b78656e2222a17d4c4aef1d588da4e2c0b54c2614b74c5615dcb8341554a44b6e20b7c343ca1db5338b3d12ae01f40b25650f5334a371edcd1"
+}

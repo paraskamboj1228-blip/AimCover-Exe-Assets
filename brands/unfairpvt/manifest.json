@@ -1,23 +1,23 @@
 {
     "brand": "UNFAIR PVT",
-    "version": "1.1.1",
-    "exe_version": "1.1.1",
-    "min_exe_version": "1.1.1",
+    "version": "1.1.1.1",
+    "exe_version": "1.1.1.1",
+    "min_exe_version": "1.1.1.1",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/unfairpvt/UnfairPvt.exe",
-    "exe_hash": "0751b4647bb5f0db7e566d4b70da658a5a1f291aed92891a5a040d563caa92bd",
+    "exe_hash": "841a5ceecc407dcf1e5e54e6ae64239164649de47c6357ae2f16b5c3ab6f924a",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
-            "hash": "d1b8cdb1bfb12914853992a1c724d3f08cf76cd948b91fdfe7b22848af4a5dca"
+            "hash": "4f5c18ff2b0ba42696ec5b58197ab6648269e97a9ad5686749346f4b8fd81b5a"
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "d78e72be0fad3fb3817ab4b744f5158ec9b4d2e2fd9201af96390baf3c44afcc"
+            "hash": "e59b8e44538eb5d1e5fde74a538ecda769f0d1a04167f2274da4c5de348693bb"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "53405f7bb9e4212885b12e15f851358cd60e512f3ad8109f4edf5dd7fbc4b256"
+            "hash": "a365f36a5ef172054fee8033b3995c39afd12f6a4fd030cb1197c00a20d0cec8"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -25,18 +25,18 @@
         },
         "inj64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj64_v2.enc",
-            "hash": "bb27fc47511d46fae43de96d7520e1fef96e2933c139ed1e973109380878cb82"
+            "hash": "c0ebedceb361d3d93e4edaaa7915cf9fcd3fec74b2ecb74d6103028d532d2eaf"
         },
         "inj64_arm64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj64a_v2.enc",
-            "hash": "b3805a28e85100fcccd49b46f755c1cab885bc7fc76489fc67306713fda1b1c7"
+            "hash": "7ccbad5f52dc16b6303c7ba94678261564989488d2a1726b1a5c17ec0ff95d14"
         },
         "ui": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/ui_v2.enc",
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-16 15:47:21 UTC",
-    "hmac": "1e90c242a4cd412b4b99d3b89b3a7dca12ebadc337181f7d6bb792e7fde99bab",
-    "ecdsa_sig": "069dc69c6f41a3b78656e2222a17d4c4aef1d588da4e2c0b54c2614b74c5615dcb8341554a44b6e20b7c343ca1db5338b3d12ae01f40b25650f5334a371edcd1"
+    "updated_at": "2026-12-16 23:58:56 UTC",
+    "hmac": "2c99e1553442da1c190db3eb672ed061618a05ef5fbafedc1a4feee9200b6c59",
+    "ecdsa_sig": "eeb71a57bf634b65b3f7b6b296feab4a3e640543aad9e8230522b0c63821c144acc542c6761572de4fbbe28cb35bb9052b750e8c8c81fa53777ce8916de9a49e"
 }

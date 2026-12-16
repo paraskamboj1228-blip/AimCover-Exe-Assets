@@ -1,40 +1,42 @@
 {
     "brand": "TOXIC 999",
-    "version": "1.1.0.10",
-    "exe_version": "1.1.0.10",
-    "min_exe_version": "1.1.0.10",
+    "version": "1.1.1",
+    "exe_version": "1.1.1",
+    "min_exe_version": "1.1.1",
     "kill_switch": false,
-    "exe_url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/brands/toxic999/Toxic999.exe",
-    "exe_hash": "a408e350af090543cfabf37fd2bcb886cfcbbf74da62e1b7097ab047b9f72ccb",
+    "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/toxic999/Toxic999.exe",
+    "exe_hash": "b336ca4d322124c4d1c361c0a931e7198ed5b747395cea061cce9cc505498668",
     "files": {
         "esp": {
-            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/esp_v2.enc",
-            "hash": "d7bff4dcddc81980798a8f14bfcda22b9a8eec4db9e66799216cc49720261e2a"
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
+            "hash": "d1b8cdb1bfb12914853992a1c724d3f08cf76cd948b91fdfe7b22848af4a5dca"
         },
         "backend": {
-            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/be_v2.enc",
-            "hash": "401811d0add0232ede9b76e10b749a17b5a835a5df255a087742889d5cd60d9d"
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
+            "hash": "d78e72be0fad3fb3817ab4b744f5158ec9b4d2e2fd9201af96390baf3c44afcc"
         },
         "backend64": {
-            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "f0eace54982645024ad6dd16f064f86ac433a32a31e941326f555ff16ad3ae16"
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
+            "hash": "53405f7bb9e4212885b12e15f851358cd60e512f3ad8109f4edf5dd7fbc4b256"
         },
         "inj32": {
-            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/inj32_v2.enc",
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
             "hash": "f9b59be2019d37ea933c1eda0a6c15144dc2d00763c391c15542be7dc542d848"
         },
         "inj64": {
-            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/inj64_v2.enc",
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj64_v2.enc",
             "hash": "bb27fc47511d46fae43de96d7520e1fef96e2933c139ed1e973109380878cb82"
         },
         "inj64_arm64": {
-            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/inj64a_v2.enc",
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj64a_v2.enc",
             "hash": "b3805a28e85100fcccd49b46f755c1cab885bc7fc76489fc67306713fda1b1c7"
         },
         "ui": {
-            "url": "https://raw.githubusercontent.com/paraskamboj1228-blip/AimCover-Exe-Assets/main/cdn/r2_9f4a/ui_v2.enc",
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/ui_v2.enc",
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-12 20:59:54 UTC"
+    "updated_at": "2026-12-16 15:38:07 UTC",
+    "hmac": "3ace4452d16ffae764059bcd10a47b8ab0982befdbae45a98f6cdefb3ee37b38",
+    "ecdsa_sig": "c3b703241a14c1a8b7e71b7b4e816ebd3a9c974ee96a95dce7523d3d7cdb8787c80cec0561156926a3f0c56f8b1a06e31384586d97ffc368611c8bbce8499930"
 }

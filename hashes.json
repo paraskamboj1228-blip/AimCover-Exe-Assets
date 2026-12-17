@@ -1,6 +1,6 @@
 {
     "version": "1.1.1.1",
-    "updated_at": "2026-12-16 23:59:05 UTC",
+    "updated_at": "2026-12-17 13:45:42 UTC",
     "assets": {
         "UnkCheats.so": {
             "sha256": "9034656ffeebb8560eefebee5aa3d2a729efc451edf0ef89cb5af9553151e5bc",
@@ -34,6 +34,12 @@
         }
     },
     "brands": {
+        "aquaxiters": {
+            "exe_name": "AquaXiters.exe",
+            "exe_sha256": "577afd395b47ba8732cac47aecc173a711706627078d66a18da34bda79b91d2e",
+            "exe_size": 4527616,
+            "manifest_path": "brands/aquaxiters/manifest.json"
+        },
         "ayush999": {
             "exe_name": "Ayush 999 Aimcover.exe",
             "exe_sha256": "45062416f07cc390a8e4173addf76060317938ffdee8692f594730a35cc92806",
@@ -108,6 +114,6 @@
         }
     },
     "auth_enc": "e2b3fdf465366b79012a77f1c7f0d75b7b911c08d4d249655cde065b18fda00c",
-    "hmac": "d0e586f230b7019a58cd0ce29653e4ded8d15ebd3693869277b6d6daa1f9b043",
-    "ecdsa_sig": "2971b05bdbfb3f207368dfda4d89d970eb93526c1e6cfaee172f9c00e76a109475d6a53c3a84451148ec823b8e1906e94f91df1b8a41bed2ec7cccfb0fb2db93"
+    "hmac": "6d08a43409c032f66266c60c01629c281c66d7ee4b3bad94e39d6cdb1d030003",
+    "ecdsa_sig": "152de4cbef1a798ad90a51023ed064a5494a232fa3407862309a6dfafc6280ab1468d82d4be8cf793d0de3208b7b77764d0ccc9561d21bc40712ec0c2f0ce3dc"
 }

@@ -1,0 +1,42 @@
+{
+    "brand": "AQUA XITERS",
+    "version": "1.1.1.1",
+    "exe_version": "1.1.1.1",
+    "min_exe_version": "1.1.1.1",
+    "kill_switch": false,
+    "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/aquaxiters/AquaXiters.exe",
+    "exe_hash": "577afd395b47ba8732cac47aecc173a711706627078d66a18da34bda79b91d2e",
+    "files": {
+        "esp": {
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
+            "hash": "4f5c18ff2b0ba42696ec5b58197ab6648269e97a9ad5686749346f4b8fd81b5a"
+        },
+        "backend": {
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
+            "hash": "e59b8e44538eb5d1e5fde74a538ecda769f0d1a04167f2274da4c5de348693bb"
+        },
+        "backend64": {
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
+            "hash": "a365f36a5ef172054fee8033b3995c39afd12f6a4fd030cb1197c00a20d0cec8"
+        },
+        "inj32": {
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
+            "hash": "f9b59be2019d37ea933c1eda0a6c15144dc2d00763c391c15542be7dc542d848"
+        },
+        "inj64": {
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj64_v2.enc",
+            "hash": "c0ebedceb361d3d93e4edaaa7915cf9fcd3fec74b2ecb74d6103028d532d2eaf"
+        },
+        "inj64_arm64": {
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj64a_v2.enc",
+            "hash": "7ccbad5f52dc16b6303c7ba94678261564989488d2a1726b1a5c17ec0ff95d14"
+        },
+        "ui": {
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/ui_v2.enc",
+            "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
+        }
+    },
+    "updated_at": "2026-12-17 13:45:35 UTC",
+    "hmac": "c88550a7a32a9f147bd6fa288e339ce8d343a89554ad85aa65926a36a11289ff",
+    "ecdsa_sig": "6c61bba7b191a2a2e9d915160dcf05760cd5001088afa905e2a06f0d82cbfef2c62343bb6bebdb296d9cffc11f7902acda13acffbd56ec8ee6303f47cae47850"
+}

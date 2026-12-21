@@ -1,23 +1,23 @@
 {
     "brand": "SUPREME XITERS",
-    "version": "1.1.1.1",
-    "exe_version": "1.1.1.1",
-    "min_exe_version": "1.1.1.1",
+    "version": "1.1.1.2",
+    "exe_version": "1.1.1.2",
+    "min_exe_version": "1.1.1.2",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/supreme/SupremeXiters.exe",
-    "exe_hash": "a8237eefa82a8a00eb508016e8c10e1dac7eae42697cf307fdb78c86fca1e23a",
+    "exe_hash": "63dbbbad86f9471d1b7d73751719df8bc59e09daa01c0798a3e7a77f72e9899f",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
-            "hash": "4f5c18ff2b0ba42696ec5b58197ab6648269e97a9ad5686749346f4b8fd81b5a"
+            "hash": "fa7e21cdc4b57456965c1a03a163fcbc7de21c9e1bed6fb1f869a4805ca33a55"
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "e59b8e44538eb5d1e5fde74a538ecda769f0d1a04167f2274da4c5de348693bb"
+            "hash": "84b11981d59b274be7ec0c4930bb888e2622e4e7b25c81ceebe34c66305d2503"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "a365f36a5ef172054fee8033b3995c39afd12f6a4fd030cb1197c00a20d0cec8"
+            "hash": "304ffdbe7899b15cdd5d975768863120466fea4d8a89cdb19735d51f8ee55d5b"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -36,7 +36,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-16 23:44:03 UTC",
-    "hmac": "1fb482fa2b955d71d7c46f0818f67cb9f907554de2ce771095d6c4cb6c7dacc2",
-    "ecdsa_sig": "a4a06de354a070a780af9561d8213b6211705ba6478fad470d0c95b30bbca363fc325f610201eb43d6de567c8bfba81eacbaa22f17404a161b372d6a8adedfd1"
+    "updated_at": "2026-12-21 21:59:00 UTC",
+    "hmac": "f720cb200748012b2add1fffe2b18a428d049ddb2c87e3eb87e40d7caf58eba4",
+    "ecdsa_sig": "97192dc3f74a0b4c19e9fa772f5396d77718c4f4accae367d2409df036fa8839ff7dbc994cff757f902202b23a77f509b8d2a9abd1c4fcbb388d60a586ec0e3c"
 }

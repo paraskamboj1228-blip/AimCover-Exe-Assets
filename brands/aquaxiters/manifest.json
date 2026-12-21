@@ -1,23 +1,23 @@
 {
     "brand": "AQUA XITERS",
-    "version": "1.1.1.1",
-    "exe_version": "1.1.1.1",
-    "min_exe_version": "1.1.1.1",
+    "version": "1.1.1.2",
+    "exe_version": "1.1.1.2",
+    "min_exe_version": "1.1.1.2",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/aquaxiters/AquaXiters.exe",
-    "exe_hash": "577afd395b47ba8732cac47aecc173a711706627078d66a18da34bda79b91d2e",
+    "exe_hash": "2e3b5e1cd7eddba53666a76b334816441cd09089f1b6978d4becaa560563dda2",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
-            "hash": "4f5c18ff2b0ba42696ec5b58197ab6648269e97a9ad5686749346f4b8fd81b5a"
+            "hash": "fa7e21cdc4b57456965c1a03a163fcbc7de21c9e1bed6fb1f869a4805ca33a55"
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "e59b8e44538eb5d1e5fde74a538ecda769f0d1a04167f2274da4c5de348693bb"
+            "hash": "84b11981d59b274be7ec0c4930bb888e2622e4e7b25c81ceebe34c66305d2503"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "a365f36a5ef172054fee8033b3995c39afd12f6a4fd030cb1197c00a20d0cec8"
+            "hash": "304ffdbe7899b15cdd5d975768863120466fea4d8a89cdb19735d51f8ee55d5b"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -36,7 +36,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-17 13:45:35 UTC",
-    "hmac": "c88550a7a32a9f147bd6fa288e339ce8d343a89554ad85aa65926a36a11289ff",
-    "ecdsa_sig": "6c61bba7b191a2a2e9d915160dcf05760cd5001088afa905e2a06f0d82cbfef2c62343bb6bebdb296d9cffc11f7902acda13acffbd56ec8ee6303f47cae47850"
+    "updated_at": "2026-12-21 22:12:40 UTC",
+    "hmac": "867604f3a42c0e07c8ca28e1cd02c0373d0a5d0e6e043907d3dbbfed4860ba27",
+    "ecdsa_sig": "8aec4f84f37fde98713854bfe1fe29d3db8edb94b53bd39005e495ea7351532d9e2f5dc10d906aab5445af1fddc9de91d19f6eed9b068b1d44031446c16d348f"
 }

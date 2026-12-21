@@ -1,23 +1,23 @@
 {
     "brand": "UNFAIR PVT",
-    "version": "1.1.1.1",
-    "exe_version": "1.1.1.1",
-    "min_exe_version": "1.1.1.1",
+    "version": "1.1.1.2",
+    "exe_version": "1.1.1.2",
+    "min_exe_version": "1.1.1.2",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/unfairpvt/UnfairPvt.exe",
-    "exe_hash": "841a5ceecc407dcf1e5e54e6ae64239164649de47c6357ae2f16b5c3ab6f924a",
+    "exe_hash": "ff3b2e95b1695b4e96990f672fe3040179b22b22e9cc9d0a7aed8ffbd3be6da9",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
-            "hash": "4f5c18ff2b0ba42696ec5b58197ab6648269e97a9ad5686749346f4b8fd81b5a"
+            "hash": "fa7e21cdc4b57456965c1a03a163fcbc7de21c9e1bed6fb1f869a4805ca33a55"
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "e59b8e44538eb5d1e5fde74a538ecda769f0d1a04167f2274da4c5de348693bb"
+            "hash": "84b11981d59b274be7ec0c4930bb888e2622e4e7b25c81ceebe34c66305d2503"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "a365f36a5ef172054fee8033b3995c39afd12f6a4fd030cb1197c00a20d0cec8"
+            "hash": "304ffdbe7899b15cdd5d975768863120466fea4d8a89cdb19735d51f8ee55d5b"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -36,7 +36,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-16 23:58:56 UTC",
-    "hmac": "2c99e1553442da1c190db3eb672ed061618a05ef5fbafedc1a4feee9200b6c59",
-    "ecdsa_sig": "eeb71a57bf634b65b3f7b6b296feab4a3e640543aad9e8230522b0c63821c144acc542c6761572de4fbbe28cb35bb9052b750e8c8c81fa53777ce8916de9a49e"
+    "updated_at": "2026-12-21 22:11:19 UTC",
+    "hmac": "87b5969bec109495da5a8d3dd64637241f40a674f2230a71c5bd4c4ea84495eb",
+    "ecdsa_sig": "517def5b8f448b83542930caef5e19bd1e03537ea3369849b44052d0abb68403ac2b80475e0b998c9605541ec2a09652967991a37a78ae19070d78136528cb1f"
 }

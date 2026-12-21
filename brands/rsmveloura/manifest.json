@@ -1,23 +1,23 @@
 {
     "brand": "RSM VELOURA",
-    "version": "1.1.1.1",
-    "exe_version": "1.1.1.1",
-    "min_exe_version": "1.1.1.1",
+    "version": "1.1.1.2",
+    "exe_version": "1.1.1.2",
+    "min_exe_version": "1.1.1.2",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/rsmveloura/RsmVeloura.exe",
-    "exe_hash": "3d137c14442a29ef37d5bded0f3a522754b4ba154b1f8b9f52b970e09947dc92",
+    "exe_hash": "c7c6d88d15c0ce8207519861a0984a76afaee6f74efac601545f729bb43cca78",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
-            "hash": "4f5c18ff2b0ba42696ec5b58197ab6648269e97a9ad5686749346f4b8fd81b5a"
+            "hash": "fa7e21cdc4b57456965c1a03a163fcbc7de21c9e1bed6fb1f869a4805ca33a55"
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "e59b8e44538eb5d1e5fde74a538ecda769f0d1a04167f2274da4c5de348693bb"
+            "hash": "84b11981d59b274be7ec0c4930bb888e2622e4e7b25c81ceebe34c66305d2503"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "a365f36a5ef172054fee8033b3995c39afd12f6a4fd030cb1197c00a20d0cec8"
+            "hash": "304ffdbe7899b15cdd5d975768863120466fea4d8a89cdb19735d51f8ee55d5b"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -36,7 +36,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-16 23:55:25 UTC",
-    "hmac": "bd9b203f802ed3983c1b3dd15f45c531531e640d9308cbdeaf8eb67aacfa5a4e",
-    "ecdsa_sig": "696982d81e503afbb5e968de232b182d38e931302fe311b2935421ef818abfc8173d9ef4767231bfa14750ca10d1c872a16392fdac3a2bea544494252b0a8cd3"
+    "updated_at": "2026-12-21 22:08:39 UTC",
+    "hmac": "23cc429eb4d8ea31c721d59bd5480db2e11e41ee7adc1f1d362027fd4ae4665b",
+    "ecdsa_sig": "4840e9ba93e2ba4eae32e14dc21be3fbbf8184de57cd9050762eb012c7bdbe773ee3a805ae4037c57f41cf8efab32ff2e56fd5035b51ce9f48e2d86468f1b049"
 }

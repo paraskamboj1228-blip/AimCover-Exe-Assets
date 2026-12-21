@@ -1,23 +1,23 @@
 {
     "brand": "HELLFIRE CORP",
-    "version": "1.1.1.1",
-    "exe_version": "1.1.1.1",
-    "min_exe_version": "1.1.1.1",
+    "version": "1.1.1.2",
+    "exe_version": "1.1.1.2",
+    "min_exe_version": "1.1.1.2",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/hellfire/HellFire%20AimCover.exe",
-    "exe_hash": "8ba1a723a56ec2dc0b63da6b041e89cc7c9048caa3b1ca8a199d334f5b74a919",
+    "exe_hash": "d02ddc22919830fb27b6072f6c19f34232598458e4afc97c2918268acebdb216",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
-            "hash": "4f5c18ff2b0ba42696ec5b58197ab6648269e97a9ad5686749346f4b8fd81b5a"
+            "hash": "fa7e21cdc4b57456965c1a03a163fcbc7de21c9e1bed6fb1f869a4805ca33a55"
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "e59b8e44538eb5d1e5fde74a538ecda769f0d1a04167f2274da4c5de348693bb"
+            "hash": "84b11981d59b274be7ec0c4930bb888e2622e4e7b25c81ceebe34c66305d2503"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "a365f36a5ef172054fee8033b3995c39afd12f6a4fd030cb1197c00a20d0cec8"
+            "hash": "304ffdbe7899b15cdd5d975768863120466fea4d8a89cdb19735d51f8ee55d5b"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -36,7 +36,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-16 23:49:08 UTC",
-    "hmac": "2528437695852e3b9b14e8884c8f35871e0327c1b3b10fdb978394cafb87e1a3",
-    "ecdsa_sig": "aeabb08b235cb00fff6799b4f847d73fe94c85f11c5e465c1bbd7654573e9f8e32aabd0415c42a6d35b9611c6b39ac7488bb6650237cf762017901ded5ef5967"
+    "updated_at": "2026-12-21 22:03:15 UTC",
+    "hmac": "d85a33311f1e46397b771970992bf42d53b5ba2df81f7003dc252b9042e82a07",
+    "ecdsa_sig": "102ca100b7249b48542fc17760a8716881390f461087f58fdb69da610a1641b349b9c14f8f0116698eb47b37c0a9f617eb2e64f6bbd3772d58c51f1692dd55ef"
 }

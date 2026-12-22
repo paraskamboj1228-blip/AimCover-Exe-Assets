@@ -1,11 +1,11 @@
 {
     "brand": "SUPREME XITERS",
-    "version": "1.1.1.2",
-    "exe_version": "1.1.1.2",
-    "min_exe_version": "1.1.1.2",
+    "version": "1.1.1.4",
+    "exe_version": "1.1.1.4",
+    "min_exe_version": "1.1.1.4",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/supreme/SupremeXiters.exe",
-    "exe_hash": "63dbbbad86f9471d1b7d73751719df8bc59e09daa01c0798a3e7a77f72e9899f",
+    "exe_hash": "743726f73625f56499d652a2bd7dd799570fab31937c0519a555f34f63ac7e0e",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -13,11 +13,11 @@
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "84b11981d59b274be7ec0c4930bb888e2622e4e7b25c81ceebe34c66305d2503"
+            "hash": "7f629668d67fc786c6cd744be22262f79034334aefde45dc03450abdcbc7437f"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "304ffdbe7899b15cdd5d975768863120466fea4d8a89cdb19735d51f8ee55d5b"
+            "hash": "d6ad2c5e7aff8a9888a793714e969f7ed337d965a160f3a842fb0532d2072f9d"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -36,7 +36,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-21 21:59:00 UTC",
-    "hmac": "f720cb200748012b2add1fffe2b18a428d049ddb2c87e3eb87e40d7caf58eba4",
-    "ecdsa_sig": "97192dc3f74a0b4c19e9fa772f5396d77718c4f4accae367d2409df036fa8839ff7dbc994cff757f902202b23a77f509b8d2a9abd1c4fcbb388d60a586ec0e3c"
+    "updated_at": "2026-12-22 15:59:07 UTC",
+    "hmac": "50d598739c6a326278541d9801a9bb063a19343194da76049eaa1f2ccef7b28c",
+    "ecdsa_sig": "4b713b69a7b78728d15cbe5e308b4734ea7ad30627ded9fe4a95665dec6b9d79020b7600a2fe215afce015e5c6c61a543fb773fcfa3081489c8be149c9e54403"
 }

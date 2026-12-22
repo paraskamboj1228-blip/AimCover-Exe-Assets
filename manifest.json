@@ -1,11 +1,11 @@
 {
     "brand": "UNK AIM COVER",
-    "version": "1.1.1.2",
-    "exe_version": "1.1.1.2",
-    "min_exe_version": "1.1.1.2",
+    "version": "1.1.1.4",
+    "exe_version": "1.1.1.4",
+    "min_exe_version": "1.1.1.4",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/UnkAimCover.exe",
-    "exe_hash": "8111b43fdceebb8dd2a76c3326739bd17940c2b91ac7de39016267336e876559",
+    "exe_hash": "22b9a428c7597ee3669b0292b1b2ab0443c580852e8bdd64a31bf0f0ee54b900",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -13,11 +13,11 @@
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "84b11981d59b274be7ec0c4930bb888e2622e4e7b25c81ceebe34c66305d2503"
+            "hash": "7f629668d67fc786c6cd744be22262f79034334aefde45dc03450abdcbc7437f"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "304ffdbe7899b15cdd5d975768863120466fea4d8a89cdb19735d51f8ee55d5b"
+            "hash": "d6ad2c5e7aff8a9888a793714e969f7ed337d965a160f3a842fb0532d2072f9d"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -36,7 +36,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-21 21:56:39 UTC",
-    "hmac": "471f50039224ca3565c50c7b4f9db485467ce6be0e5899cd44b4b875825cdcc9",
-    "ecdsa_sig": "ad529b6e1b3a3d2cae57f5d60b02ed60c1e8c382b4e0a76cd5893a27a8f979ee0c85ec1c79145d1e2910cf0f909628176710804f934c1b8ca6fcc6b17d872206"
+    "updated_at": "2026-12-22 13:55:19 UTC",
+    "hmac": "3c80b1fd6fc604123c28ecd419c7e320c5ffe6475bc57753e4871739ac456589",
+    "ecdsa_sig": "f2278ac5cdaf0840dd025441cdd090262fd55eb5002fe7ec4457a4d59ff631b32d279fdb2c83c5d6502124eff6acff3d0175f5a51f5237ff28194e62e6e952b7"
 }

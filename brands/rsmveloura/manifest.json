@@ -1,11 +1,11 @@
 {
     "brand": "RSM VELOURA",
-    "version": "1.1.1.2",
-    "exe_version": "1.1.1.2",
-    "min_exe_version": "1.1.1.2",
+    "version": "1.1.1.4",
+    "exe_version": "1.1.1.4",
+    "min_exe_version": "1.1.1.4",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/rsmveloura/RsmVeloura.exe",
-    "exe_hash": "c7c6d88d15c0ce8207519861a0984a76afaee6f74efac601545f729bb43cca78",
+    "exe_hash": "dfdc0a8b8f7d1a56df0a28a2ea08657e2a7e6ca58356f40745f07e01a87934ea",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -13,11 +13,11 @@
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "84b11981d59b274be7ec0c4930bb888e2622e4e7b25c81ceebe34c66305d2503"
+            "hash": "7f629668d67fc786c6cd744be22262f79034334aefde45dc03450abdcbc7437f"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "304ffdbe7899b15cdd5d975768863120466fea4d8a89cdb19735d51f8ee55d5b"
+            "hash": "d6ad2c5e7aff8a9888a793714e969f7ed337d965a160f3a842fb0532d2072f9d"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -36,7 +36,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-21 22:08:39 UTC",
-    "hmac": "23cc429eb4d8ea31c721d59bd5480db2e11e41ee7adc1f1d362027fd4ae4665b",
-    "ecdsa_sig": "4840e9ba93e2ba4eae32e14dc21be3fbbf8184de57cd9050762eb012c7bdbe773ee3a805ae4037c57f41cf8efab32ff2e56fd5035b51ce9f48e2d86468f1b049"
+    "updated_at": "2026-12-22 16:14:54 UTC",
+    "hmac": "086f31868cdb67254e233ea4d82d9719289ca19b4933c336aa6f7f12f2d1c76c",
+    "ecdsa_sig": "5f7ede1aaa0f4916c46181c2c87a3089f614b00ddafac3411fc7d2b114dff11cdbb961ba414dc9a73c99249c59afe167ca656bdf808f9b2f550b824310674fa2"
 }

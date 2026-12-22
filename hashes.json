@@ -1,16 +1,16 @@
 {
-    "version": "1.1.1.2",
-    "updated_at": "2026-12-21 22:12:46 UTC",
+    "version": "1.1.1.4",
+    "updated_at": "2026-12-22 13:55:25 UTC",
     "assets": {
         "UnkCheats.so": {
-            "sha256": "97a29cafe8628a995fb54880308e390b17085f8e7e9ca91d11fd7b5be9719dea",
-            "size": 1462408,
-            "enc_sha256": "84b11981d59b274be7ec0c4930bb888e2622e4e7b25c81ceebe34c66305d2503"
+            "sha256": "7cd18d07951f491b4625d9a61d1e6764b45bf3b04b16959ede9d02a0053c1556",
+            "size": 1463112,
+            "enc_sha256": "7f629668d67fc786c6cd744be22262f79034334aefde45dc03450abdcbc7437f"
         },
         "UnkCheats64.so": {
-            "sha256": "dfeac4ce5ea2857448ddf8940b93f650fe1a1dc3554e8ccd65bcf3e299bbe534",
-            "size": 1755720,
-            "enc_sha256": "304ffdbe7899b15cdd5d975768863120466fea4d8a89cdb19735d51f8ee55d5b"
+            "sha256": "10736eacc0d2848d337076b1c0ca2bca0929caa4ec0cecb4ec0fb64f91a62d6f",
+            "size": 1748616,
+            "enc_sha256": "d6ad2c5e7aff8a9888a793714e969f7ed337d965a160f3a842fb0532d2072f9d"
         },
         "UnkStreamerEsp.dll": {
             "sha256": "ae4625c4b35d45d5129d1269374d90921232b6819ddd8f1b7def94c4ac1710bb",
@@ -108,12 +108,12 @@
         },
         "unk": {
             "exe_name": "UnkAimCover.exe",
-            "exe_sha256": "8111b43fdceebb8dd2a76c3326739bd17940c2b91ac7de39016267336e876559",
+            "exe_sha256": "22b9a428c7597ee3669b0292b1b2ab0443c580852e8bdd64a31bf0f0ee54b900",
             "exe_size": 4535296,
             "manifest_path": "manifest.json"
         }
     },
     "auth_enc": "e2b3fdf465366b79012a77f1c7f0d75b7b911c08d4d249655cde065b18fda00c",
-    "hmac": "c0e2f4d786dcaa66cea8d6c2d0aff5be55c1cb36b4eb379ccabc8d0dd92af331",
-    "ecdsa_sig": "e671f178c9512b4b669ac59496e181e952235147d72ee255fd4131e95f73297757bfd42b62bd48248983463ad852d47782bd88fac2fdb3bce95b75671c031f3d"
+    "hmac": "8ccd5fc509d7fe5e5264aa402aca723671f9f11867a120ef0e6573dc798fa87f",
+    "ecdsa_sig": "1eccaf799e8eca31ecb974af9ca42c72234d20fb8d953d670d1616655bb8fd7cb33ceced78afbda089d0d4b6b0dacc5d1e6bdce96b418af202847388de575297"
 }

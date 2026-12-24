@@ -1,11 +1,11 @@
 {
     "brand": "UNK AIM COVER",
-    "version": "1.1.1.6",
-    "exe_version": "1.1.1.6",
-    "min_exe_version": "1.1.1.6",
+    "version": "1.1.1.8",
+    "exe_version": "1.1.1.8",
+    "min_exe_version": "1.1.1.8",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/UnkAimCover.exe",
-    "exe_hash": "c7db4289a40e36c8cad5c7afcc8d6c9eada667c8dc1b299918b8517204c2a6cc",
+    "exe_hash": "1b52c097e3ce15550d70fd8c9ece470d939aadf7193f2917f7a3926ec5f6793c",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -13,11 +13,11 @@
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "fb0931a07bbf2edac4d800b62a45c209d0da72b7594ab9726e057b565002f7a8"
+            "hash": "ac377fd3796a80d0d073b9be2e3b5c22d782a7aaf6b292049c29a0326449e915"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "7b3776c904919baa664fb78f786769368f6031f11ee1eeeed21e15de09e04214"
+            "hash": "e7042d6425882424da05b410f3dc60bd1df056e3e9cf32d0348a37709fe9b530"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 05:47:07 UTC",
-    "hmac": "52a13a9072bd811ed59109528208299dc2dc2e320bfc69c4ddda66f92307dcf6",
-    "ecdsa_sig": "d8aa3717b07db27e2bbc792d63878fdaf4dd3266f7ef7fc0f6d1c4a9f23d2b89a0e17b9a743bc72d4ca290f9aba3985ca18ee9b897f6e92c0417c49499b887a5"
+    "updated_at": "2026-12-24 07:03:37 UTC",
+    "hmac": "0838f8fe3b40cf1fb81c1895b6bb1914de2af2f78b09fb548eb71352a02f9845",
+    "ecdsa_sig": "26facf034a2a82c06844fcaa5a9c0489bd790f02a750004b28a62fead5ea50a872f85034e5b0b6aff98fa1eaf0e2052f05a78d6c639fcd3d67634d42dbbd3dba"
 }

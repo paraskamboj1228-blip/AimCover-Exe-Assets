@@ -1,11 +1,11 @@
 {
     "brand": "SHIVAM CHEATS",
-    "version": "1.1.1.4",
-    "exe_version": "1.1.1.4",
-    "min_exe_version": "1.1.1.4",
+    "version": "1.1.1.6",
+    "exe_version": "1.1.1.6",
+    "min_exe_version": "1.1.1.6",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/shivam/ShivamCheats.exe",
-    "exe_hash": "cf02d0cc11cbbedc13035ce022c5465ddde828557884903576edc0c4faaa877f",
+    "exe_hash": "403db374e57f900932f1d8f3493ca418ab7731086c1d5c973aa04bf9ae076f32",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 03:27:19 UTC",
-    "hmac": "19ff411182e64280509a2dbe359b271f14662bc31bea20e8c50c4e9f9b855a93",
-    "ecdsa_sig": "a1b1b4c44290773b9b2354375713a967321c13a11e568ccf521cda640697aad179d9aa2db43a99e91729e76b5c0524f443d0677ea0e2f5924189eb8e979ebfb9"
+    "updated_at": "2026-12-24 03:45:02 UTC",
+    "hmac": "a175e9bf0c266704bf56cb0a545afb87ddf7784a7900b1d861bb05fe2a059290",
+    "ecdsa_sig": "3e0550fc006245821aec9666ba09a737d907c8137ad7ceb146e3123cf95c4b130c6069cfb55c8d4a61d5896d7e6bf9939e0cf9f1727619d708a84252c515c692"
 }

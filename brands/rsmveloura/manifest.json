@@ -1,11 +1,11 @@
 {
     "brand": "RSM VELOURA",
-    "version": "1.1.1.6",
-    "exe_version": "1.1.1.6",
-    "min_exe_version": "1.1.1.6",
+    "version": "1.1.1.8",
+    "exe_version": "1.1.1.8",
+    "min_exe_version": "1.1.1.8",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/rsmveloura/RsmVeloura.exe",
-    "exe_hash": "2dab994df1c52c6ab3489b1233ab8283a45b8c0df7cfdd8dd8ea4c311ed6d912",
+    "exe_hash": "82179e29971961e10c5323dd0647ad520e4dcb11073c106dba77303bfd6b5e45",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -13,11 +13,11 @@
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "fb0931a07bbf2edac4d800b62a45c209d0da72b7594ab9726e057b565002f7a8"
+            "hash": "ac377fd3796a80d0d073b9be2e3b5c22d782a7aaf6b292049c29a0326449e915"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "7b3776c904919baa664fb78f786769368f6031f11ee1eeeed21e15de09e04214"
+            "hash": "e7042d6425882424da05b410f3dc60bd1df056e3e9cf32d0348a37709fe9b530"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 06:03:08 UTC",
-    "hmac": "349aee99d53aa914bc1e2a405ae5591f6b72a135865d5f0e8877350e435c5c41",
-    "ecdsa_sig": "f5932fc5777e2a254155e800afcffeba50b59e1606c54c7f0c3fa653d88fe4de1453d868dac27c43e9609beaf6f8aa47dd34789b81073ba4672a7102717fb50c"
+    "updated_at": "2026-12-24 07:11:56 UTC",
+    "hmac": "c8e83c000f0bae4d3db6181b93e9138897ef9c86ce9cb1d0ebdf6177f10a6e6d",
+    "ecdsa_sig": "704553efdecd58f14f9d1a69ca122b8c096b45ad7177839e614d26a0e389808f8069e92743373f250a14222466497300f72a9d9fb320ae93e08a8fade191abb9"
 }

@@ -5,7 +5,7 @@
     "min_exe_version": "1.1.1.4",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/unfairpvt/UnfairPvt.exe",
-    "exe_hash": "abb90483be291631e37559f78bc62431fe15fa12671b7a353ef604eac1ca5779",
+    "exe_hash": "abe6bc85679330b5d4ed24a55d9f2839b62c1bdebed710f6315445136a861189",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 03:08:49 UTC",
-    "hmac": "8e70d7f42b8a9342c17a99ea2de25b6f07efc44c34e55d90c48635e4ff0fc025",
-    "ecdsa_sig": "6d9d244eb09af11f087cb9d76aabe0e6ec1398bda01b79039bb7f08e670a1f49e283f3663e36b9713006bd6b9bac4207a87b0d597490f63b896ed06c6797d1ef"
+    "updated_at": "2026-12-24 03:30:28 UTC",
+    "hmac": "3c1c5ef6b4e3e24d7bb016b21a30e33552da44ac8101ee86162c9d3e734ab28b",
+    "ecdsa_sig": "5b6747949fe83694ac2755f109677ed68eb44985472a12478584270305e7767d2af3e3ae4961961b27b3e39400f53e8d9635073b42e3114b1448d7731886241f"
 }

@@ -1,11 +1,11 @@
 {
     "brand": "HELLFIRE CORP",
-    "version": "1.1.1.6",
-    "exe_version": "1.1.1.6",
-    "min_exe_version": "1.1.1.6",
+    "version": "1.1.1.8",
+    "exe_version": "1.1.1.8",
+    "min_exe_version": "1.1.1.8",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/hellfire/HellFire%20AimCover.exe",
-    "exe_hash": "25e43c777568f29089f283538744a345fe8803c7179b06f44eea6a4ea0424e10",
+    "exe_hash": "8c26619e00fdf4e95a1653f4fed13b4d725797b4febff0dd8e07e41d2dc8a2c4",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -13,11 +13,11 @@
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "fb0931a07bbf2edac4d800b62a45c209d0da72b7594ab9726e057b565002f7a8"
+            "hash": "ac377fd3796a80d0d073b9be2e3b5c22d782a7aaf6b292049c29a0326449e915"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "7b3776c904919baa664fb78f786769368f6031f11ee1eeeed21e15de09e04214"
+            "hash": "e7042d6425882424da05b410f3dc60bd1df056e3e9cf32d0348a37709fe9b530"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 05:54:41 UTC",
-    "hmac": "f61d2aef006825ac317b918a70a9cae039378d57a4a663f76a730bdef90e06df",
-    "ecdsa_sig": "b7face3d4196a4dfba661e2009fe4ec019b15eaa5fa7a37b4f6f03155cd28e59393c75161f0e4f907b05d93e0aeeca7839bf05014ef44a37d3c42fc373c761af"
+    "updated_at": "2026-12-24 07:08:00 UTC",
+    "hmac": "1bb83cf437270676aa15d09fc9e82bfc111e4afcf0b4cbfeca9aff7be9f4c149",
+    "ecdsa_sig": "67d840f9c3ec29cbeea46f910a6128c4fb4881879f518a2611ce25dd39b5242ac6ddeb99853ccb054ddbaf08a3af2a87ba4a49d4cfc7804e1b958d066180dbc8"
 }

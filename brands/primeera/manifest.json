@@ -1,11 +1,11 @@
 {
     "brand": "PRIME ERAA - WINEBERRY",
-    "version": "1.1.1.4",
-    "exe_version": "1.1.1.4",
-    "min_exe_version": "1.1.1.4",
+    "version": "1.1.1.6",
+    "exe_version": "1.1.1.6",
+    "min_exe_version": "1.1.1.6",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/primeera/Prime%20Era%20Wineberry.exe",
-    "exe_hash": "8bd7cc092fb3c83419231180092089f0ea731fba04f7bcaadb6159c1c4aad87c",
+    "exe_hash": "ef588a67320324dfb094beeafb472255a037764302280f8fbda7203dd2c1e720",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 03:25:25 UTC",
-    "hmac": "b4125259ecbcc60e9057fad106828b9d4fab34f29098025b8d8520a18f37fdec",
-    "ecdsa_sig": "ddfd00d309f0be2305fea7ab2178ab2442a48c8ff9e42e70ad6f753b67402467c03d25a9b49fb87ec0d4976639833cec0429b8aed7cc4e4a30d45eeb832b6f65"
+    "updated_at": "2026-12-24 03:43:09 UTC",
+    "hmac": "dcb29adbeab60408d44c52a732f0d8e2b7cdacfe84fb92c03b9c2cc9893df8a8",
+    "ecdsa_sig": "c25ded52cf7dac0754c01ecd31325caf66d32e4d76f8b3c599910f8716d383daef17520bfb962c9355f7032de26507fe17f0a0042063c23b72fdd1334d87d548"
 }

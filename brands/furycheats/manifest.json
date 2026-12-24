@@ -5,7 +5,7 @@
     "min_exe_version": "1.1.1.4",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/furycheats/FuryCheats.exe",
-    "exe_hash": "be0dac47aae664acb72a22a9ffdf846a4d8ae3948eeb1236071a3a8a114f3ae0",
+    "exe_hash": "c4e2a9ae79c0d9e5c2d258300493c928557145ff2f542f4dde6ee77fc7cfd2d8",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 03:10:51 UTC",
-    "hmac": "78b866119afe0e2e7338fc2e6509c3e33dcb313e461867365bc0eaea2f0f24b9",
-    "ecdsa_sig": "4121870c04c80323553811873e3e14ed52721054d7570501f91ba2ee404e0078d806e9f11afb027a5c4c64d59ce4a747b329f3418d1e79617502798836685f8e"
+    "updated_at": "2026-12-24 03:35:49 UTC",
+    "hmac": "860e405c467978261ca8a16a9814006a3d9eccf1643129292f6bd9645acc9980",
+    "ecdsa_sig": "2764d970eae7de8fb6dc2b8fb8994a8a0ed3dd8c31858b3d987898ed88e8972b1002d0d047be7e0e57e589235d164a3d49a027c9ec395e1ffb64ce46186eb999"
 }

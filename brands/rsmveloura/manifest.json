@@ -1,11 +1,11 @@
 {
     "brand": "RSM VELOURA",
-    "version": "1.1.1.4",
-    "exe_version": "1.1.1.4",
-    "min_exe_version": "1.1.1.4",
+    "version": "1.1.1.6",
+    "exe_version": "1.1.1.6",
+    "min_exe_version": "1.1.1.6",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/rsmveloura/RsmVeloura.exe",
-    "exe_hash": "0023efa1d16a857e140ed4bccb5765c2730d23fa69236761001250335b1c7dc9",
+    "exe_hash": "b6ffe3cfbff5b53cf0cf2fdc2084b35d759344239c44e1564e48901e91700d95",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 03:28:22 UTC",
-    "hmac": "672b12f226db422795a3485d6c19af6ee86cbd9a0b2f99a1690edb0fb8a84c6e",
-    "ecdsa_sig": "50fd8f95757a6f0ccbb780a6671883f6ae0ac29ea1719caa2f0c7bbc71dd157824ce015dd66f0872de93ce7a5cde1b2625bb4056b4ac09babc1201440699c4da"
+    "updated_at": "2026-12-24 03:45:58 UTC",
+    "hmac": "11118885cc3e4b2e636c7b1c3ac59ba71514763675b5ab60ea919502769114fe",
+    "ecdsa_sig": "a142c35de75287643a4dd232c24ef6d4abba984f2e6bef3d2949804a8e8e7ebab1f68fbf1333d6e9c2ffafe19d7fb9b41ab76c2e9a420029e3cf212ee68f7fd3"
 }

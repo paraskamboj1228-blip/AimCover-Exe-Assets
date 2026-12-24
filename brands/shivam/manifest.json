@@ -1,11 +1,11 @@
 {
     "brand": "SHIVAM CHEATS",
-    "version": "1.1.1.6",
-    "exe_version": "1.1.1.6",
-    "min_exe_version": "1.1.1.6",
+    "version": "1.1.1.8",
+    "exe_version": "1.1.1.8",
+    "min_exe_version": "1.1.1.8",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/shivam/ShivamCheats.exe",
-    "exe_hash": "b24edef01cff0c28fd2c5a06c939607f67fdd71715131bca55967f360a7a1b62",
+    "exe_hash": "4199c893d64bcb5c99d0aa9d1c35b4e2e84a743dc4de23a4e9e2ca7c0674bc07",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -13,11 +13,11 @@
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "fb0931a07bbf2edac4d800b62a45c209d0da72b7594ab9726e057b565002f7a8"
+            "hash": "ac377fd3796a80d0d073b9be2e3b5c22d782a7aaf6b292049c29a0326449e915"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "7b3776c904919baa664fb78f786769368f6031f11ee1eeeed21e15de09e04214"
+            "hash": "e7042d6425882424da05b410f3dc60bd1df056e3e9cf32d0348a37709fe9b530"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 06:00:59 UTC",
-    "hmac": "7df6fa4ec0a57e2bbc2e2d9299ede58c55d276a81eb221b6a8b5827d0847ebe2",
-    "ecdsa_sig": "19e633fe463936028a7833a4b9d5e32bb0e0d94751321d1288141bda1075e056aff6dd2e99d17e5133e5a71df0bfc8060eebebe1342771844acdd8e7e8dd25ef"
+    "updated_at": "2026-12-24 07:10:58 UTC",
+    "hmac": "ea1579ea12dd242b2150a654445e28d75de834d66c18e0e658888039f5e92627",
+    "ecdsa_sig": "f82d7ef55fa694e50b88b8537dcc9aa61f5f1c9ca9082735c30a99c1e04522482d44bba973024331fd647244727f63b8913a87b15391702faac214a22e374a8e"
 }

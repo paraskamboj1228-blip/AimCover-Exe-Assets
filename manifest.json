@@ -5,7 +5,7 @@
     "min_exe_version": "1.1.1.4",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/UnkAimCover.exe",
-    "exe_hash": "49e125ed8090c78f892063cfdb5cbc8b69e8fc2dcaa525cfc3213af873c11034",
+    "exe_hash": "3cae22fd111298698142c65626c375b6f4bb49738dec0a5bd57d24793b2e1464",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 02:58:18 UTC",
-    "hmac": "44a38a01411772dfd6e7e9a7aa225e40587429ac7e1a0fb468311a03f7f027c4",
-    "ecdsa_sig": "1710a71e04c9a2147ed004a6313c227f6cdd991dbdda74922b033b030ba208156c37c331ec4c6b38ff14b67fa49789fd17dc4e8ae4607d6b3164acc37f45c937"
+    "updated_at": "2026-12-24 03:20:44 UTC",
+    "hmac": "eb4e5538306ecc1a16d1a552333e1a17a106775994f47a9ac307de6db94f3aa8",
+    "ecdsa_sig": "bf5963b89e1e98479b926b79823d26d582516b619f810ac0c8d7c6e00e3c378b5b8b5bd332903972e34dfe1a2cf6424ed9a14b268b7422dc7873026233a0576f"
 }

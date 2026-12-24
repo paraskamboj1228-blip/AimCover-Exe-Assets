@@ -1,11 +1,11 @@
 {
     "brand": "UNK AIM COVER",
-    "version": "1.1.1.4",
-    "exe_version": "1.1.1.4",
-    "min_exe_version": "1.1.1.4",
+    "version": "1.1.1.6",
+    "exe_version": "1.1.1.6",
+    "min_exe_version": "1.1.1.6",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/UnkAimCover.exe",
-    "exe_hash": "3cae22fd111298698142c65626c375b6f4bb49738dec0a5bd57d24793b2e1464",
+    "exe_hash": "8c9a366b34c7900e4c99c26a6fb76405a3905850f5181ef4ad25d4a17881a52c",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 03:20:44 UTC",
-    "hmac": "eb4e5538306ecc1a16d1a552333e1a17a106775994f47a9ac307de6db94f3aa8",
-    "ecdsa_sig": "bf5963b89e1e98479b926b79823d26d582516b619f810ac0c8d7c6e00e3c378b5b8b5bd332903972e34dfe1a2cf6424ed9a14b268b7422dc7873026233a0576f"
+    "updated_at": "2026-12-24 03:38:27 UTC",
+    "hmac": "aeed01ab82075b6b1c0ca96d2debac0868b3c40d8c8ab85655a5b583f32b281f",
+    "ecdsa_sig": "8a1239bb33701c4f282139b8bad00c7257a3f7cc5d913327696f96fa6fc3891da8e2e4973741e05f283d553062eb76d9919037d0c3e56d17046615208db9560d"
 }

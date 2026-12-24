@@ -5,38 +5,42 @@
     "min_exe_version": "1.1.1.4",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/UnkAimCover.exe",
-    "exe_hash": "5bdd65701e595397b1971476d61c433419711900b7f7c1ccdec9bb5a8cf1535b",
+    "exe_hash": "49e125ed8090c78f892063cfdb5cbc8b69e8fc2dcaa525cfc3213af873c11034",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
-            "hash": "fa7e21cdc4b57456965c1a03a163fcbc7de21c9e1bed6fb1f869a4805ca33a55"
+            "hash": "057b5cc6c083190c676e643164323fd3bfe116c76dcd70d9f5a0c820fe51b8ee"
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "7f629668d67fc786c6cd744be22262f79034334aefde45dc03450abdcbc7437f"
+            "hash": "27e3b2b2439855a1c3ba24feeb38d294339b99a902f199422626428ae68869aa"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "d6ad2c5e7aff8a9888a793714e969f7ed337d965a160f3a842fb0532d2072f9d"
+            "hash": "02f4967a3d7a3ee174528229b2825d8cb63b17903b1f185e1d6374f9f8710d2c"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
-            "hash": "f9b59be2019d37ea933c1eda0a6c15144dc2d00763c391c15542be7dc542d848"
+            "hash": "2ced28979c758788624672d77790ee21d07cf27f605b4a081a450f6a8eb576f7"
         },
         "inj64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj64_v2.enc",
-            "hash": "c0ebedceb361d3d93e4edaaa7915cf9fcd3fec74b2ecb74d6103028d532d2eaf"
+            "hash": "4cabdc370e5905b1a292d8746e5c4b532de3ff6752d0119810bf2f0b33c30959"
         },
         "inj64_arm64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj64a_v2.enc",
-            "hash": "7ccbad5f52dc16b6303c7ba94678261564989488d2a1726b1a5c17ec0ff95d14"
+            "hash": "2924bbd322b2fd2096c60ff2afda9aa65d3c36699e9d50bbba3ddf05681e668e"
+        },
+        "stager32": {
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/stager32_v2.enc",
+            "hash": "d3b2d053291c8eba6d2332214b2a34aa73f827727fd741ad5773f128b929f644"
         },
         "ui": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/ui_v2.enc",
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-22 15:57:37 UTC",
-    "hmac": "70c7e1711c900e37d7dc0e4f82e58bc78cbe4b03d6c2c30335f87d087dfdeed2",
-    "ecdsa_sig": "fbe57843d890e160306e0e40f6b13568b6c766fce5850822dc0bbcdd5af2de2ce1bf3f35b5d2968fa06e9dd801e84326eea9a97675379f3dd059f55fe3705acd"
+    "updated_at": "2026-12-24 02:58:18 UTC",
+    "hmac": "44a38a01411772dfd6e7e9a7aa225e40587429ac7e1a0fb468311a03f7f027c4",
+    "ecdsa_sig": "1710a71e04c9a2147ed004a6313c227f6cdd991dbdda74922b033b030ba208156c37c331ec4c6b38ff14b67fa49789fd17dc4e8ae4607d6b3164acc37f45c937"
 }

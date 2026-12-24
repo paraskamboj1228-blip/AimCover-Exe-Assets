@@ -5,7 +5,7 @@
     "min_exe_version": "1.1.1.6",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/silentx/Silent%20x%20Night.exe",
-    "exe_hash": "ecc149a9f4797f9b1f05aea1a046c2528360cab6950cd4aa62b06a60d1ad4583",
+    "exe_hash": "7f6ae080e097d25452add1b4c96d59bd28253a9eff86f0c3a01aa860e43bd3f2",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -13,11 +13,11 @@
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "001b38501ba35792e9ec284b4311a2934df0bd738a26ad0949ad476472b76a08"
+            "hash": "fb0931a07bbf2edac4d800b62a45c209d0da72b7594ab9726e057b565002f7a8"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "22263b8dd3a8dcc747d8c15327613dfbfd2847034effbcdbac9bb4b010145dca"
+            "hash": "7b3776c904919baa664fb78f786769368f6031f11ee1eeeed21e15de09e04214"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 05:06:05 UTC",
-    "hmac": "d5ecf2d95d03580bbf109afb507948d4d311b408cec9dbecd719dd0be9d00b05",
-    "ecdsa_sig": "7c108333db687c5ea7ae52d908a7c85fa527d1bcaef4cd94fa741438e2df28482654957428eeded3bd6ba96121784c2f90bb848c7009f449571418ea5e26abcc"
+    "updated_at": "2026-12-24 05:52:32 UTC",
+    "hmac": "a05129d12f07816761d69dec46f78b6a44306f13013c6fd085af6802a68083be",
+    "ecdsa_sig": "e624998ae5c9681b9cab7076aec0af11382dc9562579637488c68d430155746325ab7908aada285ddb2b269a63a6186d705e3e46e5ae8eb4c851ab7d44d431b6"
 }

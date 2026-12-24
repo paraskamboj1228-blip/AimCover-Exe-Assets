@@ -1,6 +1,6 @@
 {
     "version": "1.1.1.4",
-    "updated_at": "2026-12-24 03:10:57 UTC",
+    "updated_at": "2026-12-24 03:34:14 UTC",
     "assets": {
         "UnkCheats.so": {
             "sha256": "bf28e46742c95247f4d5ec749d476ea23e6f0a91b1dc450a2af189e6c4907367",
@@ -41,8 +41,8 @@
     "brands": {
         "aquaxiters": {
             "exe_name": "AquaXiters.exe",
-            "exe_sha256": "f805a47b36878290cd49e004dfbc556bc8ef2e307caea0422b97c621bf6db23f",
-            "exe_size": 4482088,
+            "exe_sha256": "a13cf81281b864636c0a2627892e4eb606daa1acc75343d25a0080aaa0832a7e",
+            "exe_size": 4488232,
             "manifest_path": "brands/aquaxiters/manifest.json"
         },
         "ayush999": {
@@ -125,6 +125,6 @@
         }
     },
     "auth_enc": "e2b3fdf465366b79012a77f1c7f0d75b7b911c08d4d249655cde065b18fda00c",
-    "hmac": "d0461c7776f8cfb91cb09ce655d737328cfd6ad401d8ad58be6dfe5460317aa3",
-    "ecdsa_sig": "4a47afa7bee82e617e31bb5a9165f8aa1f370705cd09e0d7256ffa4d1e94b494e60ca778dfe4c12cd36538e820f8211aad85b2d881413602da743426e4483c9e"
+    "hmac": "6ce16deb22e86765fe164506ef2dde59075e7a1c39b207cc6f1be31b39343a1e",
+    "ecdsa_sig": "b93bf6f25b839fba9c4fcc7faa8ab0e8f47fb4e84dc8ac066a080cdd9e434d43a140dde0034088e8a039290bbbc289b0218228c798063db4449036c654cb9d9d"
 }

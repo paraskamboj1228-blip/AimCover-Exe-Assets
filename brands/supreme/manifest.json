@@ -5,7 +5,7 @@
     "min_exe_version": "1.1.1.6",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/supreme/SupremeXiters.exe",
-    "exe_hash": "d70fa7399e61c582c7e1b92c5c6b5453d90fc444f27aa4104593e1e7c24a4d18",
+    "exe_hash": "f7dd5c7425ae22210736045d7d5b44208227cf5b8b1db1add2304ca52fc27485",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -13,11 +13,11 @@
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "27e3b2b2439855a1c3ba24feeb38d294339b99a902f199422626428ae68869aa"
+            "hash": "001b38501ba35792e9ec284b4311a2934df0bd738a26ad0949ad476472b76a08"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "02f4967a3d7a3ee174528229b2825d8cb63b17903b1f185e1d6374f9f8710d2c"
+            "hash": "22263b8dd3a8dcc747d8c15327613dfbfd2847034effbcdbac9bb4b010145dca"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 03:39:23 UTC",
-    "hmac": "66a25f355c1164f164dd11c185ff67c980377b2cc63b25e40e06ce8056cb6000",
-    "ecdsa_sig": "d6c69d3fdb49091aeacc460c8f02e24d2fead34ede9400fc73cf44d7a9f63095f96cbab40489ab0aa212aead7962c4599238f2fe25af2f4ceeb4979a2066d84b"
+    "updated_at": "2026-12-24 04:33:04 UTC",
+    "hmac": "b1a41c38b48a885d80eed732e81b694398c85f7e08e66b3ca9f023986a8a9c23",
+    "ecdsa_sig": "a8f08a0b6cb9c125f53616666667fd3ea22dd3ef0e0e42ef8994c4948cd7c67fced2ae231611c0b7df895c2a3c2c6eb4bace1453956d538ec5c96fe0cef925e3"
 }

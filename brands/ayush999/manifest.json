@@ -5,7 +5,7 @@
     "min_exe_version": "1.1.1.6",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/ayush999/Ayush%20999%20Aimcover.exe",
-    "exe_hash": "a209f5d5f7d70eabd80fccd322b2779a5e4c49674572a745c78b8a66ca9fc012",
+    "exe_hash": "fc92c8e505773704b47c645c6f2c83bab4fc31e7cadb4737d6767e4ad764e74c",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -13,11 +13,11 @@
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "001b38501ba35792e9ec284b4311a2934df0bd738a26ad0949ad476472b76a08"
+            "hash": "fb0931a07bbf2edac4d800b62a45c209d0da72b7594ab9726e057b565002f7a8"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "22263b8dd3a8dcc747d8c15327613dfbfd2847034effbcdbac9bb4b010145dca"
+            "hash": "7b3776c904919baa664fb78f786769368f6031f11ee1eeeed21e15de09e04214"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 05:05:06 UTC",
-    "hmac": "1abd749d113e9590682d959e304eb91964c7523dbaf97c8383bdd32f9a494553",
-    "ecdsa_sig": "7558aee3ac79790fbf250c4bea52f1f7f6b6693067df0cd1f9a709cbd17c7feb491e813fdf2edea5d03fc449cb61ef25b910d94d5507561e8b996d9f786062f8"
+    "updated_at": "2026-12-24 05:50:27 UTC",
+    "hmac": "81bb7ecd0825fb51876aa219b5184982c3725a083c4ea44e3c7a1edfd5122974",
+    "ecdsa_sig": "100d88c4103883acec656592477c9f6241d55779b6d8e57e034227dbe88b6d0c96e85f61cfd04a6f5ccc2b0f428710a0cc9488b4cab5c9fa73b88125103846ca"
 }

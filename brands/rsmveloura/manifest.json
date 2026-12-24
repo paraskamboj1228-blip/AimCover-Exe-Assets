@@ -5,7 +5,7 @@
     "min_exe_version": "1.1.1.6",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/rsmveloura/RsmVeloura.exe",
-    "exe_hash": "f73e988b956994237874c29b2903037b0b564fc7d219b58206b8fdfa7afe446e",
+    "exe_hash": "2dab994df1c52c6ab3489b1233ab8283a45b8c0df7cfdd8dd8ea4c311ed6d912",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -13,11 +13,11 @@
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "001b38501ba35792e9ec284b4311a2934df0bd738a26ad0949ad476472b76a08"
+            "hash": "fb0931a07bbf2edac4d800b62a45c209d0da72b7594ab9726e057b565002f7a8"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "22263b8dd3a8dcc747d8c15327613dfbfd2847034effbcdbac9bb4b010145dca"
+            "hash": "7b3776c904919baa664fb78f786769368f6031f11ee1eeeed21e15de09e04214"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 05:10:53 UTC",
-    "hmac": "c0dfe7b110e44981359902719987e95b015f79cfefb0ed4447acad647398b8ff",
-    "ecdsa_sig": "8f0f14f1d1335dfca84105f546022494bd87905f1347385d516a8ea66e7410c92ee582d3cd1b486aec49468271ea8c6f8fd2d3ef5eafe717035a14f20ee44626"
+    "updated_at": "2026-12-24 06:03:08 UTC",
+    "hmac": "349aee99d53aa914bc1e2a405ae5591f6b72a135865d5f0e8877350e435c5c41",
+    "ecdsa_sig": "f5932fc5777e2a254155e800afcffeba50b59e1606c54c7f0c3fa653d88fe4de1453d868dac27c43e9609beaf6f8aa47dd34789b81073ba4672a7102717fb50c"
 }

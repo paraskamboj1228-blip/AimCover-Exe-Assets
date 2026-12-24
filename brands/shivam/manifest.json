@@ -5,7 +5,7 @@
     "min_exe_version": "1.1.1.6",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/shivam/ShivamCheats.exe",
-    "exe_hash": "403db374e57f900932f1d8f3493ca418ab7731086c1d5c973aa04bf9ae076f32",
+    "exe_hash": "e0e7da623eefe716fac286bd6ac382e5105e4f673c39037e0bf9ffb4cdc4ba1c",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -13,11 +13,11 @@
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "27e3b2b2439855a1c3ba24feeb38d294339b99a902f199422626428ae68869aa"
+            "hash": "001b38501ba35792e9ec284b4311a2934df0bd738a26ad0949ad476472b76a08"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "02f4967a3d7a3ee174528229b2825d8cb63b17903b1f185e1d6374f9f8710d2c"
+            "hash": "22263b8dd3a8dcc747d8c15327613dfbfd2847034effbcdbac9bb4b010145dca"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 03:45:02 UTC",
-    "hmac": "a175e9bf0c266704bf56cb0a545afb87ddf7784a7900b1d861bb05fe2a059290",
-    "ecdsa_sig": "3e0550fc006245821aec9666ba09a737d907c8137ad7ceb146e3123cf95c4b130c6069cfb55c8d4a61d5896d7e6bf9939e0cf9f1727619d708a84252c515c692"
+    "updated_at": "2026-12-24 04:41:39 UTC",
+    "hmac": "bd3eed97761340718168e8f6167925961e02c5de41f80831827861deb38b81a7",
+    "ecdsa_sig": "da1bccfeb4882cb26acb7085b00b1779af6140c069dcc096fe24de1b6cf974666b97c6076d857af0042661ce43a0fc2bb9f59f255179b5eeaa0fd0dc962e0c57"
 }

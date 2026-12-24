@@ -5,7 +5,7 @@
     "min_exe_version": "1.1.1.6",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/aquaxiters/AquaXiters.exe",
-    "exe_hash": "2a54dd1d0d28b503eef4520fdd342883bcb90c73dc05a5729bae41d0396cbf24",
+    "exe_hash": "b664cacd8cab4e81bc857830d906f08dfde4a9c45cf7f982d1c7d2537396542b",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 04:47:07 UTC",
-    "hmac": "345dafc3f24766cb5cadbf106aa6607474546e55969ae9b7d412274ea9d441a3",
-    "ecdsa_sig": "d405498d6640bf114b351ad453f9c7d46f6126b94a2e89001ae4a4b4fb3e97bdeab198bfbee24230cb18cd043b09db76053f19512c069d62ea79472b289895e6"
+    "updated_at": "2026-12-24 05:13:49 UTC",
+    "hmac": "ada53173885acb88ded84710c2f6de712d210b862bbcad57ea1763fc51afb241",
+    "ecdsa_sig": "e93dc2a197da26932af4eb69c4a52b9ad678bb2e31d3cc9f0ddc217e4847a98aed83dd8ee0eba771ce5da57c69d5958ecc527d769b0ad454039edd2661d86ec7"
 }

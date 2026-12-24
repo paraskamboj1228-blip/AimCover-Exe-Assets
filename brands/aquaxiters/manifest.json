@@ -1,11 +1,11 @@
 {
     "brand": "AQUA XITERS",
-    "version": "1.1.1.6",
-    "exe_version": "1.1.1.6",
-    "min_exe_version": "1.1.1.6",
+    "version": "1.1.1.8",
+    "exe_version": "1.1.1.8",
+    "min_exe_version": "1.1.1.8",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/aquaxiters/AquaXiters.exe",
-    "exe_hash": "dfe7f6db82c9893e4bff5c5719c40b831e86a2a91ce83713683aaad948fb259e",
+    "exe_hash": "dbe03c8f3ff9d006730d229a1eca062243a15de346b1d2526586c2d9990d5594",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -13,11 +13,11 @@
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "fb0931a07bbf2edac4d800b62a45c209d0da72b7594ab9726e057b565002f7a8"
+            "hash": "ac377fd3796a80d0d073b9be2e3b5c22d782a7aaf6b292049c29a0326449e915"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "7b3776c904919baa664fb78f786769368f6031f11ee1eeeed21e15de09e04214"
+            "hash": "e7042d6425882424da05b410f3dc60bd1df056e3e9cf32d0348a37709fe9b530"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 06:07:56 UTC",
-    "hmac": "ecaa7e4794ff2e71dcd89d230dd14165d33af2686e0fd3c53f2d8b99093069c4",
-    "ecdsa_sig": "b7c4db23e2ef867070bb1008afbaa1ac3d86073c475032053b73fe957bec8753b1c61facf9f4f4276e075560cc78c355470234a0b8c21e9e5c9f66c3dd5854c1"
+    "updated_at": "2026-12-24 07:14:45 UTC",
+    "hmac": "3376e36c5c761101aab743191edec600a96a433750383dbaf7865effb11ac5b1",
+    "ecdsa_sig": "b74e8ad0a16f28095a55db6bef8360a2d4f7ecf7a172bdfd60d0faf95c7cd1077244a88d28e32671537fc8ac34e5bef15186792edfee20800cc8a43db8f1f129"
 }

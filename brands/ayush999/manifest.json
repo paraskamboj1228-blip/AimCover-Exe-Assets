@@ -1,11 +1,11 @@
 {
     "brand": "AYUSH 999",
-    "version": "1.1.1.6",
-    "exe_version": "1.1.1.6",
-    "min_exe_version": "1.1.1.6",
+    "version": "1.1.1.8",
+    "exe_version": "1.1.1.8",
+    "min_exe_version": "1.1.1.8",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/ayush999/Ayush%20999%20Aimcover.exe",
-    "exe_hash": "fc92c8e505773704b47c645c6f2c83bab4fc31e7cadb4737d6767e4ad764e74c",
+    "exe_hash": "3bc18f50ca7d51632e1363a4e0472b5ff3dd147de37aea7a7553022af9032522",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -13,11 +13,11 @@
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "fb0931a07bbf2edac4d800b62a45c209d0da72b7594ab9726e057b565002f7a8"
+            "hash": "ac377fd3796a80d0d073b9be2e3b5c22d782a7aaf6b292049c29a0326449e915"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "7b3776c904919baa664fb78f786769368f6031f11ee1eeeed21e15de09e04214"
+            "hash": "e7042d6425882424da05b410f3dc60bd1df056e3e9cf32d0348a37709fe9b530"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 05:50:27 UTC",
-    "hmac": "81bb7ecd0825fb51876aa219b5184982c3725a083c4ea44e3c7a1edfd5122974",
-    "ecdsa_sig": "100d88c4103883acec656592477c9f6241d55779b6d8e57e034227dbe88b6d0c96e85f61cfd04a6f5ccc2b0f428710a0cc9488b4cab5c9fa73b88125103846ca"
+    "updated_at": "2026-12-24 07:05:53 UTC",
+    "hmac": "f8331cde21e1d2b7511f33297762900c658e0a89ec9e442e29bc1ccc5df5dd3c",
+    "ecdsa_sig": "94f091b9ccbcabc7eeaabcb966e999c9502ff58dc93e2deb2f5162db868e956ee2d6df9926701ed0639eff5ed1678f1b094512a3e4dc5b3d338b3d962a425c69"
 }

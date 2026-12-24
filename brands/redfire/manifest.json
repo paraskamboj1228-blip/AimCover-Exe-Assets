@@ -5,7 +5,7 @@
     "min_exe_version": "1.1.1.6",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/redfire/RedFire.exe",
-    "exe_hash": "7bcc79d06d92b721fe53a474a8c0f37393ed13d931f66aee5c9e12d59d9ea70e",
+    "exe_hash": "8c4bb810164d0f7b460b1c546cd5b78ce783cd87e29c8e97b47bdfe31d65a5a3",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -13,11 +13,11 @@
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "27e3b2b2439855a1c3ba24feeb38d294339b99a902f199422626428ae68869aa"
+            "hash": "001b38501ba35792e9ec284b4311a2934df0bd738a26ad0949ad476472b76a08"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "02f4967a3d7a3ee174528229b2825d8cb63b17903b1f185e1d6374f9f8710d2c"
+            "hash": "22263b8dd3a8dcc747d8c15327613dfbfd2847034effbcdbac9bb4b010145dca"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 03:46:55 UTC",
-    "hmac": "91b7ae7a72aa8b08b815ef2443da62d0d262e7ad3cfb3cf2d6dcde0db7779f2b",
-    "ecdsa_sig": "73ce40431bbc45171492f56028284554f953999df8f1a1111f653318a01e6902da3c7b7602f83fedfb9db4adeb3a23c916106b9f7d223f2decd7005d42b582cd"
+    "updated_at": "2026-12-24 04:44:27 UTC",
+    "hmac": "37b64b5b7cb990db5cda105f3e7dc355e73dfb6a724656c380916b48c4d36d3b",
+    "ecdsa_sig": "65d2298080ab0ac916e25f420e4d18fcc98288ff728f891e514865a8d37609a531abbec0b612b5ce2c0d1a180e55c23e4445b72aa704670ad6cb127840790a01"
 }

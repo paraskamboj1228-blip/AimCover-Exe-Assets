@@ -1,11 +1,11 @@
 {
     "brand": "FURY CHEATS",
-    "version": "1.1.1.6",
-    "exe_version": "1.1.1.6",
-    "min_exe_version": "1.1.1.6",
+    "version": "1.1.1.8",
+    "exe_version": "1.1.1.8",
+    "min_exe_version": "1.1.1.8",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/furycheats/FuryCheats.exe",
-    "exe_hash": "d66fbdf6e1f5364200789371731894c2eedeea9865d965b03375d54ad583000b",
+    "exe_hash": "5fe24a5654dd6981374d4bbdccf99382a3d40a97cfdf83577118c63ff1029751",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -13,11 +13,11 @@
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "fb0931a07bbf2edac4d800b62a45c209d0da72b7594ab9726e057b565002f7a8"
+            "hash": "ac377fd3796a80d0d073b9be2e3b5c22d782a7aaf6b292049c29a0326449e915"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "7b3776c904919baa664fb78f786769368f6031f11ee1eeeed21e15de09e04214"
+            "hash": "e7042d6425882424da05b410f3dc60bd1df056e3e9cf32d0348a37709fe9b530"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 06:08:56 UTC",
-    "hmac": "746bada51d482218199260d45cacfdf4d3bbb43af44e869626793d407cc96a0f",
-    "ecdsa_sig": "8ba10dd9c473bfaebe83e9bdd2c70ccfa33eaba3ad3d3dd0953b10cee1f01a3feebc96994ce7995c3519ada01e7305b702ad8c20eda5d3dc3c5d2f015497c903"
+    "updated_at": "2026-12-24 07:15:43 UTC",
+    "hmac": "ecdd54b4add84df44508aba7af9afb682331c8af24fc24a391ca408664dca841",
+    "ecdsa_sig": "e9b98091a5357e9c88d223429fc13a53fcc3af97427840328af83f33f663419b216d9b16962d3231f02c0c05606900492852005e0e2c7272dec9eba203e715c9"
 }

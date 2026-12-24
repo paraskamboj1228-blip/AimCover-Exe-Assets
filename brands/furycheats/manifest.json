@@ -1,11 +1,11 @@
 {
     "brand": "FURY CHEATS",
-    "version": "1.1.1.4",
-    "exe_version": "1.1.1.4",
-    "min_exe_version": "1.1.1.4",
+    "version": "1.1.1.6",
+    "exe_version": "1.1.1.6",
+    "min_exe_version": "1.1.1.6",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/furycheats/FuryCheats.exe",
-    "exe_hash": "c4e2a9ae79c0d9e5c2d258300493c928557145ff2f542f4dde6ee77fc7cfd2d8",
+    "exe_hash": "55df7500a7108e19c5b13be84ac11a54b4bb85982c94fd7a7b0e7509a7118b69",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 03:35:49 UTC",
-    "hmac": "860e405c467978261ca8a16a9814006a3d9eccf1643129292f6bd9645acc9980",
-    "ecdsa_sig": "2764d970eae7de8fb6dc2b8fb8994a8a0ed3dd8c31858b3d987898ed88e8972b1002d0d047be7e0e57e589235d164a3d49a027c9ec395e1ffb64ce46186eb999"
+    "updated_at": "2026-12-24 03:49:46 UTC",
+    "hmac": "1292fbbdb2a791a832060ffb30e09bcfcddb695bf18dfa6fe3b96836796f8265",
+    "ecdsa_sig": "92b23d45a9697a5c4dfd60f86eb4f705fdb9b907953540b378a0d3cc2daca7a5fb3f755a6f5487b5bd34fb3ca745386cfeeec55ff258be0551c2cf96bf50e8bd"
 }

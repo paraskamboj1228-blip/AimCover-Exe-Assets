@@ -1,16 +1,16 @@
 {
     "version": "1.1.1.6",
-    "updated_at": "2026-12-24 05:14:57 UTC",
+    "updated_at": "2026-12-24 06:09:02 UTC",
     "assets": {
         "UnkCheats.so": {
-            "sha256": "4b39b5e4fce6e1c5f9bb7e114f1e5c093b9762b3cb790d1916989f3a2ff98519",
-            "size": 5099916,
-            "enc_sha256": "001b38501ba35792e9ec284b4311a2934df0bd738a26ad0949ad476472b76a08"
+            "sha256": "b0ad56d644f21ed105989d02eeb09bc165374c5572cab9efbc6ea592af927fbe",
+            "size": 3517580,
+            "enc_sha256": "fb0931a07bbf2edac4d800b62a45c209d0da72b7594ab9726e057b565002f7a8"
         },
         "UnkCheats64.so": {
-            "sha256": "03680ff4871d9c990a1507c0d4596dd2097ad5719e73cf9ae4eff7e14a9f5482",
-            "size": 6034144,
-            "enc_sha256": "22263b8dd3a8dcc747d8c15327613dfbfd2847034effbcdbac9bb4b010145dca"
+            "sha256": "6c53642fea2006d4e8bb80914f1d647050e56e924a1a3af87f1277c96d3cefa3",
+            "size": 4104864,
+            "enc_sha256": "7b3776c904919baa664fb78f786769368f6031f11ee1eeeed21e15de09e04214"
         },
         "UnkStreamerEsp.dll": {
             "sha256": "a8bffbe03d061473af5b0ac86669db68f906fc47a5eaad176c8e2bc4794e2978",
@@ -41,68 +41,68 @@
     "brands": {
         "aquaxiters": {
             "exe_name": "AquaXiters.exe",
-            "exe_sha256": "b664cacd8cab4e81bc857830d906f08dfde4a9c45cf7f982d1c7d2537396542b",
-            "exe_size": 4491816,
+            "exe_sha256": "dfe7f6db82c9893e4bff5c5719c40b831e86a2a91ce83713683aaad948fb259e",
+            "exe_size": 4484648,
             "manifest_path": "brands/aquaxiters/manifest.json"
         },
         "ayush999": {
             "exe_name": "Ayush 999 Aimcover.exe",
-            "exe_sha256": "a209f5d5f7d70eabd80fccd322b2779a5e4c49674572a745c78b8a66ca9fc012",
-            "exe_size": 4533288,
+            "exe_sha256": "fc92c8e505773704b47c645c6f2c83bab4fc31e7cadb4737d6767e4ad764e74c",
+            "exe_size": 4543528,
             "manifest_path": "brands/ayush999/manifest.json"
         },
         "furycheats": {
             "exe_name": "FuryCheats.exe",
-            "exe_sha256": "e3db34bf87d98a1d585f38797d007b3c921172105b15445536976ce73fce8ca5",
-            "exe_size": 4406824,
+            "exe_sha256": "d66fbdf6e1f5364200789371731894c2eedeea9865d965b03375d54ad583000b",
+            "exe_size": 4399656,
             "manifest_path": "brands/furycheats/manifest.json"
         },
         "hellfire": {
             "exe_name": "HellFire AimCover.exe",
-            "exe_sha256": "28da04aa8eacdca00e84157cacb129742d92a41944d9d263b4f0044dc82d3036",
-            "exe_size": 4459560,
+            "exe_sha256": "25e43c777568f29089f283538744a345fe8803c7179b06f44eea6a4ea0424e10",
+            "exe_size": 4464680,
             "manifest_path": "brands/hellfire/manifest.json"
         },
         "primeera": {
             "exe_name": "Prime Era Wineberry.exe",
-            "exe_sha256": "3232afeb68daa47f10fe3741985d7540b6c7995daa221a7bdff536f0550470e9",
-            "exe_size": 4670504,
+            "exe_sha256": "35032c71700e25a41c31211771b8d42a38a96db3a4dca6ee474a64ab708047e5",
+            "exe_size": 4663336,
             "manifest_path": "brands/primeera/manifest.json"
         },
         "redfire": {
             "exe_name": "RedFire.exe",
-            "exe_sha256": "4c7aa49498388cbc916693ad83b6617355c93898d993d674d32e1aba9e8ee18c",
-            "exe_size": 4381736,
+            "exe_sha256": "5dc2ce174c3c79a0991fba93ad5af72c1f79fb4be3ce6d836f5a71cf96c81739",
+            "exe_size": 4382760,
             "manifest_path": "brands/redfire/manifest.json"
         },
         "rsmveloura": {
             "exe_name": "RsmVeloura.exe",
-            "exe_sha256": "f73e988b956994237874c29b2903037b0b564fc7d219b58206b8fdfa7afe446e",
-            "exe_size": 4604456,
+            "exe_sha256": "2dab994df1c52c6ab3489b1233ab8283a45b8c0df7cfdd8dd8ea4c311ed6d912",
+            "exe_size": 4601384,
             "manifest_path": "brands/rsmveloura/manifest.json"
         },
         "shivam": {
             "exe_name": "ShivamCheats.exe",
-            "exe_sha256": "9a22eeb1402df77506566bb72da94a4ebfa8965e0aa2e47b3e290808540ad014",
-            "exe_size": 4495400,
+            "exe_sha256": "b24edef01cff0c28fd2c5a06c939607f67fdd71715131bca55967f360a7a1b62",
+            "exe_size": 4497960,
             "manifest_path": "brands/shivam/manifest.json"
         },
         "silentx": {
             "exe_name": "Silent x Night.exe",
-            "exe_sha256": "ecc149a9f4797f9b1f05aea1a046c2528360cab6950cd4aa62b06a60d1ad4583",
-            "exe_size": 4472872,
+            "exe_sha256": "7f6ae080e097d25452add1b4c96d59bd28253a9eff86f0c3a01aa860e43bd3f2",
+            "exe_size": 4470312,
             "manifest_path": "brands/silentx/manifest.json"
         },
         "supreme": {
             "exe_name": "SupremeXiters.exe",
-            "exe_sha256": "829ab6e0f5cb04d9b3a726c8ba9b982714082da9110ecd05bbac39d16c8b2b49",
-            "exe_size": 4721704,
+            "exe_sha256": "955f8708b67da4778864a619f1bb5a25dd7fa9829cf8a1e5bf3e2a31ef833c7f",
+            "exe_size": 4727848,
             "manifest_path": "brands/supreme/manifest.json"
         },
         "toxic999": {
             "exe_name": "Toxic999.exe",
-            "exe_sha256": "68496a0e2494ca2fdf3398b68093383c92b8cb9249338e08e716b17b22d62131",
-            "exe_size": 4478504,
+            "exe_sha256": "29fe14b020f7beb97ccf47d66fa853bbe44865a8aadd4fe62ed3bdebdbfac267",
+            "exe_size": 4482600,
             "manifest_path": "brands/toxic999/manifest.json"
         },
         "unfairmatrix": {
@@ -113,18 +113,18 @@
         },
         "unfairpvt": {
             "exe_name": "UnfairPvt.exe",
-            "exe_sha256": "9b834fb3ecaa4ac7f7e3ac55df38e7f6dc107080ca3b78ad3410253f0b834d65",
-            "exe_size": 4376104,
+            "exe_sha256": "a3fbc67a372852d80d8d386f4923f7d27ee849d80b794a560d1bc348c187c717",
+            "exe_size": 4377640,
             "manifest_path": "brands/unfairpvt/manifest.json"
         },
         "unk": {
             "exe_name": "UnkAimCover.exe",
-            "exe_sha256": "38387add7186985157a353b709b559dca4318c6719a2aa6a381a96d46db658df",
-            "exe_size": 4545576,
+            "exe_sha256": "c7db4289a40e36c8cad5c7afcc8d6c9eada667c8dc1b299918b8517204c2a6cc",
+            "exe_size": 4557352,
             "manifest_path": "manifest.json"
         }
     },
     "auth_enc": "e2b3fdf465366b79012a77f1c7f0d75b7b911c08d4d249655cde065b18fda00c",
-    "hmac": "992d29d308500e42076e86fb468f0f413c04394681549691e3d7266edd0fa7f4",
-    "ecdsa_sig": "c2b8059df33d2bd409568301fe300dc32f576b16cc375d795598203c90f6458fbdae67f2082ab6aac8accb3d90e0f997c27eb173c8e306ffbd9fce3a858c990b"
+    "hmac": "9a8221be13888bce9d5b2c4c4e415113cec657df83212041b2579439cffb2b4f",
+    "ecdsa_sig": "a1f4a0decf3c0ee9d1e15594fd1da0d1de704dbbbebc0335fb517efd3910a20e687b663092cc66230525c5b939e55754427dcba99721002ab4988002c84c2429"
 }

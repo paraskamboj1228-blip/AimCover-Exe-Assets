@@ -5,7 +5,7 @@
     "min_exe_version": "1.1.1.6",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/supreme/SupremeXiters.exe",
-    "exe_hash": "f7dd5c7425ae22210736045d7d5b44208227cf5b8b1db1add2304ca52fc27485",
+    "exe_hash": "829ab6e0f5cb04d9b3a726c8ba9b982714082da9110ecd05bbac39d16c8b2b49",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 04:33:04 UTC",
-    "hmac": "b1a41c38b48a885d80eed732e81b694398c85f7e08e66b3ca9f023986a8a9c23",
-    "ecdsa_sig": "a8f08a0b6cb9c125f53616666667fd3ea22dd3ef0e0e42ef8994c4948cd7c67fced2ae231611c0b7df895c2a3c2c6eb4bace1453956d538ec5c96fe0cef925e3"
+    "updated_at": "2026-12-24 05:04:08 UTC",
+    "hmac": "74a4f15f500f49936268680e947bd5e81607309873f45511cd28b2c461dc842f",
+    "ecdsa_sig": "d5edd84fb9823b1cb71b93bbb278d8150a738003476369c6636af3a2ec93841326871bd9b5ddf7229577b66dd9bbb8d988efcaa823a4c4a52a62c5b53883b640"
 }

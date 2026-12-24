@@ -1,11 +1,11 @@
 {
     "brand": "RED FIRE",
-    "version": "1.1.1.6",
-    "exe_version": "1.1.1.6",
-    "min_exe_version": "1.1.1.6",
+    "version": "1.1.1.8",
+    "exe_version": "1.1.1.8",
+    "min_exe_version": "1.1.1.8",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/redfire/RedFire.exe",
-    "exe_hash": "5dc2ce174c3c79a0991fba93ad5af72c1f79fb4be3ce6d836f5a71cf96c81739",
+    "exe_hash": "31e3ee8132d0d6a308b67b960dd1551665a4bb332d00d8ae10bd75e709a60a5e",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -13,11 +13,11 @@
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "fb0931a07bbf2edac4d800b62a45c209d0da72b7594ab9726e057b565002f7a8"
+            "hash": "ac377fd3796a80d0d073b9be2e3b5c22d782a7aaf6b292049c29a0326449e915"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "7b3776c904919baa664fb78f786769368f6031f11ee1eeeed21e15de09e04214"
+            "hash": "e7042d6425882424da05b410f3dc60bd1df056e3e9cf32d0348a37709fe9b530"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 06:05:13 UTC",
-    "hmac": "c47585c0a1e54c3f75f320750baaf1b56399415eed66a5bcb0e5a3a8d220caaa",
-    "ecdsa_sig": "87f60f53ad79939a283298bd1648afcf1cc69eeef863d0d81d95cfd2419bb7cd69687d51c626fbe6a215f4aeb437c6e8dc0452934d99dac687f4b7852a9bf77d"
+    "updated_at": "2026-12-24 07:12:53 UTC",
+    "hmac": "eeea144df4b8511d80bdbe8b4d382e597508c2b262f2c754d7e8af5c5faebebc",
+    "ecdsa_sig": "0083dbe3c01318a1c703b1f87fd7581f8f3002b0da45e78ab718c010d83e14460129219b3dcd4845a69c54ca5575fccac6f555e400ceca428389317aa38722ca"
 }

@@ -5,7 +5,7 @@
     "min_exe_version": "1.1.1.4",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/ayush999/Ayush%20999%20Aimcover.exe",
-    "exe_hash": "5df0839ebe5d0aad32951b22ac2c9e914626ed2bf0d1e38e1b883d0c2d15117b",
+    "exe_hash": "d1942364ca6d98799981b82500a050754e9260e6d583596e963c9a4cb9f09248",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 03:00:18 UTC",
-    "hmac": "81bcb1fb2fcc264e06cbd13644d523bf7f867bcfc052f1602dbeed2270307c43",
-    "ecdsa_sig": "deec94491a97e9e5b878d09e44e8e952d627ca2da6c8cc7c99e4fb7b0c690fae5dfb2de890bbe796b4cedab56adacf962b531b78cd13230c7cdc4a141ef98fdf"
+    "updated_at": "2026-12-24 03:22:37 UTC",
+    "hmac": "d3fba915e3f7a538154b122e9ab814fda016a5a9a33e476d481a2817be0a4bd4",
+    "ecdsa_sig": "ddd9448bec4b21dfe6340ff9657aae65a1d7b9bac545cc74d7582fc0de4437d55d35a4617c267bf43ef44bde1f149382d7b71c89b2f59f2c2359101697e4c7f5"
 }

@@ -5,38 +5,42 @@
     "min_exe_version": "1.1.1.4",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/ayush999/Ayush%20999%20Aimcover.exe",
-    "exe_hash": "92a1af791bcf0b14363862ac8e1042db0916c1ce9b294c69606faff01fcf50b0",
+    "exe_hash": "5df0839ebe5d0aad32951b22ac2c9e914626ed2bf0d1e38e1b883d0c2d15117b",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
-            "hash": "fa7e21cdc4b57456965c1a03a163fcbc7de21c9e1bed6fb1f869a4805ca33a55"
+            "hash": "057b5cc6c083190c676e643164323fd3bfe116c76dcd70d9f5a0c820fe51b8ee"
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "7f629668d67fc786c6cd744be22262f79034334aefde45dc03450abdcbc7437f"
+            "hash": "27e3b2b2439855a1c3ba24feeb38d294339b99a902f199422626428ae68869aa"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "d6ad2c5e7aff8a9888a793714e969f7ed337d965a160f3a842fb0532d2072f9d"
+            "hash": "02f4967a3d7a3ee174528229b2825d8cb63b17903b1f185e1d6374f9f8710d2c"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
-            "hash": "f9b59be2019d37ea933c1eda0a6c15144dc2d00763c391c15542be7dc542d848"
+            "hash": "2ced28979c758788624672d77790ee21d07cf27f605b4a081a450f6a8eb576f7"
         },
         "inj64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj64_v2.enc",
-            "hash": "c0ebedceb361d3d93e4edaaa7915cf9fcd3fec74b2ecb74d6103028d532d2eaf"
+            "hash": "4cabdc370e5905b1a292d8746e5c4b532de3ff6752d0119810bf2f0b33c30959"
         },
         "inj64_arm64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj64a_v2.enc",
-            "hash": "7ccbad5f52dc16b6303c7ba94678261564989488d2a1726b1a5c17ec0ff95d14"
+            "hash": "2924bbd322b2fd2096c60ff2afda9aa65d3c36699e9d50bbba3ddf05681e668e"
+        },
+        "stager32": {
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/stager32_v2.enc",
+            "hash": "d3b2d053291c8eba6d2332214b2a34aa73f827727fd741ad5773f128b929f644"
         },
         "ui": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/ui_v2.enc",
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-22 16:00:45 UTC",
-    "hmac": "cfbcb78320006a63f9f00417f6e7e9bcbd5406c3c317f1e0ac5fd2e17cfa2d08",
-    "ecdsa_sig": "302549470cf642f699e8a928de781fd31a52bd650d0248c2d28fbe07bfdbaa5cd7710e73c3cc17827350e4f7362d46668e73a1dbce333b30a7cabe1c6fc4a3db"
+    "updated_at": "2026-12-24 03:00:18 UTC",
+    "hmac": "81bcb1fb2fcc264e06cbd13644d523bf7f867bcfc052f1602dbeed2270307c43",
+    "ecdsa_sig": "deec94491a97e9e5b878d09e44e8e952d627ca2da6c8cc7c99e4fb7b0c690fae5dfb2de890bbe796b4cedab56adacf962b531b78cd13230c7cdc4a141ef98fdf"
 }

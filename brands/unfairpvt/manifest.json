@@ -1,11 +1,11 @@
 {
     "brand": "UNFAIR PVT",
-    "version": "1.1.1.6",
-    "exe_version": "1.1.1.6",
-    "min_exe_version": "1.1.1.6",
+    "version": "1.1.1.8",
+    "exe_version": "1.1.1.8",
+    "min_exe_version": "1.1.1.8",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/unfairpvt/UnfairPvt.exe",
-    "exe_hash": "a3fbc67a372852d80d8d386f4923f7d27ee849d80b794a560d1bc348c187c717",
+    "exe_hash": "1d23f0f11628ef5c221f982f3b2c720b6996885d5e77e6249c05d83be324a9c7",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -13,11 +13,11 @@
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "fb0931a07bbf2edac4d800b62a45c209d0da72b7594ab9726e057b565002f7a8"
+            "hash": "ac377fd3796a80d0d073b9be2e3b5c22d782a7aaf6b292049c29a0326449e915"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "7b3776c904919baa664fb78f786769368f6031f11ee1eeeed21e15de09e04214"
+            "hash": "e7042d6425882424da05b410f3dc60bd1df056e3e9cf32d0348a37709fe9b530"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 06:06:55 UTC",
-    "hmac": "88fcf8381a9c2d9d321730a9e71c86fd17d7e6d7748b001dffe34bc66883608b",
-    "ecdsa_sig": "496de38cb2f72f7a59792817d904b6537324d1e7851593269905375f6aa3eb7153fe6ccdfcf9f1e656e5759aca189faf49ce347a5b3abfee1e1c19106436df06"
+    "updated_at": "2026-12-24 07:13:49 UTC",
+    "hmac": "93daddeeeddf8a2a619a95c9157a2a63bdc082a9a4d6ab3bd78e109b2bfc666d",
+    "ecdsa_sig": "8394911ec2b887de415f1318dcdb1f4d449eb921ef4149e1d8ae52f62503b1199b22be34b1804bbfeff2cf7030d44935e19c62406656c2b7fa2a43202104f724"
 }

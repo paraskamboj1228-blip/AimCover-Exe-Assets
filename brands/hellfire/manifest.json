@@ -5,7 +5,7 @@
     "min_exe_version": "1.1.1.4",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/hellfire/HellFire%20AimCover.exe",
-    "exe_hash": "746aca9194dca9260cd83973852399f8f0f2aed1c8940a1bd54a56405d9fbaf5",
+    "exe_hash": "330d02bc9527567f43e4df9305d9591d981790385c392421d335157fd6c1935a",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 03:02:32 UTC",
-    "hmac": "b31cb3f7509e681817c214bfddd592cc8a5df66c3f1e13187c06eb85a3926cf4",
-    "ecdsa_sig": "38827b95be3b765aa110a24e25d5851e1e4d2492b0880f10b4da7efd368f43a06eae8989855756e9ae960aec01310315b505314bde488a7a218ec2d1281d497f"
+    "updated_at": "2026-12-24 03:24:30 UTC",
+    "hmac": "808c1801afce92e675c33bfd45d0136e99665b19257d5d8f789f064c3c30042c",
+    "ecdsa_sig": "37a641022b3d4852a4c97011cce3484e1502d69ab758ea57464e33b5e271cfd1fa5f0393af8d1cc43bcc40cbc0e1a82f9c9521bb202e749226686cd219ed1c68"
 }

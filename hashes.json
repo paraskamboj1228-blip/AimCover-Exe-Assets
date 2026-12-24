@@ -1,6 +1,6 @@
 {
     "version": "1.1.1.4",
-    "updated_at": "2026-12-24 03:34:14 UTC",
+    "updated_at": "2026-12-24 03:35:55 UTC",
     "assets": {
         "UnkCheats.so": {
             "sha256": "bf28e46742c95247f4d5ec749d476ea23e6f0a91b1dc450a2af189e6c4907367",
@@ -53,8 +53,8 @@
         },
         "furycheats": {
             "exe_name": "FuryCheats.exe",
-            "exe_sha256": "be0dac47aae664acb72a22a9ffdf846a4d8ae3948eeb1236071a3a8a114f3ae0",
-            "exe_size": 4359208,
+            "exe_sha256": "c4e2a9ae79c0d9e5c2d258300493c928557145ff2f542f4dde6ee77fc7cfd2d8",
+            "exe_size": 4393512,
             "manifest_path": "brands/furycheats/manifest.json"
         },
         "hellfire": {
@@ -125,6 +125,6 @@
         }
     },
     "auth_enc": "e2b3fdf465366b79012a77f1c7f0d75b7b911c08d4d249655cde065b18fda00c",
-    "hmac": "6ce16deb22e86765fe164506ef2dde59075e7a1c39b207cc6f1be31b39343a1e",
-    "ecdsa_sig": "b93bf6f25b839fba9c4fcc7faa8ab0e8f47fb4e84dc8ac066a080cdd9e434d43a140dde0034088e8a039290bbbc289b0218228c798063db4449036c654cb9d9d"
+    "hmac": "b4a39fd77e0dec464b5e0a1866ef18b8d94222413d98a7b028cc572c0166752b",
+    "ecdsa_sig": "c591d22e19a84ff1948519c65669ef72eb1425e28ef8fb553b59ac1a54ea4a2d99eb17a8a61c7bd6a3469d8cdd4d243b878f9ac89833db699cba8e33d5dc766c"
 }

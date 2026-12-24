@@ -1,11 +1,11 @@
 {
     "brand": "SILENT X NIGHT",
-    "version": "1.1.1.4",
-    "exe_version": "1.1.1.4",
-    "min_exe_version": "1.1.1.4",
+    "version": "1.1.1.6",
+    "exe_version": "1.1.1.6",
+    "min_exe_version": "1.1.1.6",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/silentx/Silent%20x%20Night.exe",
-    "exe_hash": "7a880a97cae612d1360d6b80b01fd640bd652f7e003e16c0337646116fac3fc2",
+    "exe_hash": "ebf21173d9ae17b06d831afbaa2ae14bc25e35acfc4900c6ace7210cbd9e6282",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 03:23:35 UTC",
-    "hmac": "53b9640b2d7f8d3bba7bfcc29304cad60e8555f88cb828dcd6ae42c3c0365d81",
-    "ecdsa_sig": "b20594bcf54b26476b129097f97df4a787012ae6eccad891898e1f08b879317703b061e00ee8cfad8fa35e5b2f495514334acac9aa2cd7e288bcb0ee8e79789b"
+    "updated_at": "2026-12-24 03:41:17 UTC",
+    "hmac": "3180f6c03d9cceb1c90496911b3820a6eecdd13dc4169addad570905d2e1fe3a",
+    "ecdsa_sig": "62f479e57162c96d7cc0fb87e83aaefdc6c48ac2abe9986600d7a68578692f76a044f3f0d5a6e54383ce908cc92cbc06d56df557f259b022b2fe9ddb1e68d0fa"
 }

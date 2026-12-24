@@ -5,7 +5,7 @@
     "min_exe_version": "1.1.1.6",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/toxic999/Toxic999.exe",
-    "exe_hash": "ccf1a13e7f38bbbabf124799efcef13987d484624485f39d94f8a8f303271545",
+    "exe_hash": "68496a0e2494ca2fdf3398b68093383c92b8cb9249338e08e716b17b22d62131",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 04:40:23 UTC",
-    "hmac": "3c142761e030df032e36e59e669a6e54aa65c18f67d15f1e2fdfd9bd63623a51",
-    "ecdsa_sig": "422ba8750282d05e77e9115a7de6b789b9df455fef9097fd144187be4abcd9b2e03a882547a09b018ab7ea0a335a933571066c9276a68a82aae04f60ee32a869"
+    "updated_at": "2026-12-24 05:08:58 UTC",
+    "hmac": "c2a6bc2e5508aa40b04c2c5a77515a86223fd3f56279ccdb181d0f61bfa22274",
+    "ecdsa_sig": "1b05691673ab1f3b72deacd6fd1d8c3da602d658aea01d91dd301a1343455d573d109e42ae082e4b31d144513cde6f503e3bf5eb0d0d588344f68494c6839566"
 }

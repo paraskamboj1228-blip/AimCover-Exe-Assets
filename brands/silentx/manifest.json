@@ -1,11 +1,11 @@
 {
     "brand": "SILENT X NIGHT",
-    "version": "1.1.1.6",
-    "exe_version": "1.1.1.6",
-    "min_exe_version": "1.1.1.6",
+    "version": "1.1.1.8",
+    "exe_version": "1.1.1.8",
+    "min_exe_version": "1.1.1.8",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/silentx/Silent%20x%20Night.exe",
-    "exe_hash": "7f6ae080e097d25452add1b4c96d59bd28253a9eff86f0c3a01aa860e43bd3f2",
+    "exe_hash": "9ac87bf1ae37229ba49f9335459cd36e5f36956a7dbf9b02e0a5664ca7fb5b9e",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -13,11 +13,11 @@
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "fb0931a07bbf2edac4d800b62a45c209d0da72b7594ab9726e057b565002f7a8"
+            "hash": "ac377fd3796a80d0d073b9be2e3b5c22d782a7aaf6b292049c29a0326449e915"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "7b3776c904919baa664fb78f786769368f6031f11ee1eeeed21e15de09e04214"
+            "hash": "e7042d6425882424da05b410f3dc60bd1df056e3e9cf32d0348a37709fe9b530"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 05:52:32 UTC",
-    "hmac": "a05129d12f07816761d69dec46f78b6a44306f13013c6fd085af6802a68083be",
-    "ecdsa_sig": "e624998ae5c9681b9cab7076aec0af11382dc9562579637488c68d430155746325ab7908aada285ddb2b269a63a6186d705e3e46e5ae8eb4c851ab7d44d431b6"
+    "updated_at": "2026-12-24 07:06:55 UTC",
+    "hmac": "e90a9b2a75764d55be1ecfa68fe461259d6ed098c91f65edf47ad1905d7d3b15",
+    "ecdsa_sig": "de48613e8b2b0fd5bb5e1a6b6b250a6fb7446b4a628acdff4f5fd0e0ca4b9da8fba4dc836636415a286e05e6aa567eacf74db3e268acf1559d0237119b19f95a"
 }

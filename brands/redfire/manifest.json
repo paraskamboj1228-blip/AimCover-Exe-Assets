@@ -5,7 +5,7 @@
     "min_exe_version": "1.1.1.4",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/redfire/RedFire.exe",
-    "exe_hash": "74ee5277bcf5b53576781d9ba75d357c0ec9ba78a8fc9f309d856fda667115ec",
+    "exe_hash": "8d5961ff949ba26d367397ff88cfc60242f6528740bcb44e1ac2a128d0a90aa6",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 03:07:49 UTC",
-    "hmac": "da3f86161b9d5c5a8ff5fd2068c2a374287e326c174691e239d7f50c6dfd8d39",
-    "ecdsa_sig": "539eeae4954f2a76d8913a6116127064e859f1e80869568b9e41e65657a9316ef1dd724937725baf71040bbc385b07df8c79ab6d55fb0866eb07a42a0f0acbfa"
+    "updated_at": "2026-12-24 03:29:18 UTC",
+    "hmac": "fb0eb5bd5b33eddb5b5ae5fc4e5b97f04c666754cf27bdf340bad912f9c6d604",
+    "ecdsa_sig": "5c3ac926337138deec21d7b05ebe9cc7ef37514f21e1de684b8781ba5d4f1b8b10174b3452e0da791418c7be17c9c9a0b375a2eb7ac38333174aa6240c4ce955"
 }

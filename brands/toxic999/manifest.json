@@ -1,11 +1,11 @@
 {
     "brand": "TOXIC 999",
-    "version": "1.1.1.6",
-    "exe_version": "1.1.1.6",
-    "min_exe_version": "1.1.1.6",
+    "version": "1.1.1.8",
+    "exe_version": "1.1.1.8",
+    "min_exe_version": "1.1.1.8",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/toxic999/Toxic999.exe",
-    "exe_hash": "29fe14b020f7beb97ccf47d66fa853bbe44865a8aadd4fe62ed3bdebdbfac267",
+    "exe_hash": "83e14ee2606214dc82ae8018b62526d5495aa3f9a01fe4b867dc94fd1344c838",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -13,11 +13,11 @@
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "fb0931a07bbf2edac4d800b62a45c209d0da72b7594ab9726e057b565002f7a8"
+            "hash": "ac377fd3796a80d0d073b9be2e3b5c22d782a7aaf6b292049c29a0326449e915"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "7b3776c904919baa664fb78f786769368f6031f11ee1eeeed21e15de09e04214"
+            "hash": "e7042d6425882424da05b410f3dc60bd1df056e3e9cf32d0348a37709fe9b530"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 05:58:55 UTC",
-    "hmac": "026efb7ea4183c21f34f389c2d3817eabbd02ffa6bd4a7cb00b35fb6833169c0",
-    "ecdsa_sig": "f773b7e216cf5634c708302844bc5080dbbfd0c5d6ebebbf96af435938db6fc149c8cf2b9aedd8456293b1ee133d7b2b45638f2e1c279499ec0b3f3461526df7"
+    "updated_at": "2026-12-24 07:10:02 UTC",
+    "hmac": "c261bf8038066c04dcd7c9999456acbde0eb7d123e8ab3875c432ff9f796112b",
+    "ecdsa_sig": "1a1e21f764a010a01ff58037acbefe2a34385de444c40e90d1d8013e360937aaf80325eb49e46f652b9bda474c406d45b2c7682d195cbfc93608671fafcbbc5b"
 }

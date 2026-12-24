@@ -5,7 +5,7 @@
     "min_exe_version": "1.1.1.6",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/unfairpvt/UnfairPvt.exe",
-    "exe_hash": "c95dbc1c2359906e6384e254ebe8a2884d0229a53589dc26c5307802a0dffd05",
+    "exe_hash": "b02a5dda4d7af215ebaf5c20210467631e34c6c7ebb8f47ce215e3289fe851dc",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -13,11 +13,11 @@
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "27e3b2b2439855a1c3ba24feeb38d294339b99a902f199422626428ae68869aa"
+            "hash": "001b38501ba35792e9ec284b4311a2934df0bd738a26ad0949ad476472b76a08"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "02f4967a3d7a3ee174528229b2825d8cb63b17903b1f185e1d6374f9f8710d2c"
+            "hash": "22263b8dd3a8dcc747d8c15327613dfbfd2847034effbcdbac9bb4b010145dca"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 03:47:52 UTC",
-    "hmac": "25d975610596b7e46b20a0ac11ccf5e026bd5bc683f79f862bd873f344124ef4",
-    "ecdsa_sig": "85e882df03a35b0036d9b29c3b0bc378b0dc33f9370178cc6f102a84a84234ad0b329871eab090c788514e407957269be825c01b316e2a436b34aecaff6b7e78"
+    "updated_at": "2026-12-24 04:45:47 UTC",
+    "hmac": "86c352e60d50e8c023d3beedbaadc5efa0cf846370d9430608c64fb2aded2045",
+    "ecdsa_sig": "63e0eb49e8867d418f66ca75ef07e1f0ce9aa7d6d72d56ed37e48e1975382310c7d4e420cf7f40bd39f8ac0593c1099f690628ed7834a9dd3338638dbdacfcb7"
 }

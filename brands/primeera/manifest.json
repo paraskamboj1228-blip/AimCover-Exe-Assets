@@ -1,11 +1,11 @@
 {
     "brand": "PRIME ERAA - WINEBERRY",
-    "version": "1.1.1.6",
-    "exe_version": "1.1.1.6",
-    "min_exe_version": "1.1.1.6",
+    "version": "1.1.1.8",
+    "exe_version": "1.1.1.8",
+    "min_exe_version": "1.1.1.8",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/primeera/Prime%20Era%20Wineberry.exe",
-    "exe_hash": "35032c71700e25a41c31211771b8d42a38a96db3a4dca6ee474a64ab708047e5",
+    "exe_hash": "5a70315af0e8b9088287d724e67a0710c82d574b7780ad7577ee39eb81110c2f",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -13,11 +13,11 @@
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "fb0931a07bbf2edac4d800b62a45c209d0da72b7594ab9726e057b565002f7a8"
+            "hash": "ac377fd3796a80d0d073b9be2e3b5c22d782a7aaf6b292049c29a0326449e915"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "7b3776c904919baa664fb78f786769368f6031f11ee1eeeed21e15de09e04214"
+            "hash": "e7042d6425882424da05b410f3dc60bd1df056e3e9cf32d0348a37709fe9b530"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 05:56:48 UTC",
-    "hmac": "5f34c915bac8cba9452e3a51efe15973c129ab278953a814f9b3d58d3f6848a6",
-    "ecdsa_sig": "8e16fac00d8f3a48827c16216528683e841f3a83c1f90ded2296a17b744248b97d268237377531f18d539780cb52b79bdaff99765ef8e7a4b849a62cc0b5df02"
+    "updated_at": "2026-12-24 07:09:03 UTC",
+    "hmac": "6489a2c46249e9710e5365c9b3521887d9678362d82672f0b657a6e1c2bd3d09",
+    "ecdsa_sig": "62c2ca3a5e4b4390cf24e79125a1530b4f530d701e950e9e91e2c6e9405eab5fff8586fb0e923f774c4a7ee7a039a9a2b04acf0c1eac635d4b38574219385f89"
 }

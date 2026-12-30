@@ -5,7 +5,7 @@
     "min_exe_version": "1.1.1.9",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/toxic999/Toxic999.exe",
-    "exe_hash": "25e59f83932fe1cdcdb817e4c9a880e043ff8554decd551a67023478eb94308c",
+    "exe_hash": "1b97585832c3be79d5ab98d78b7dc9103fae5a1b10225f6c08386164ea744f43",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -13,11 +13,11 @@
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "5a822100814e4c9a649b84f164bcab343d1ccf7ce5df59cd78d675481eb32b21"
+            "hash": "44115b0e071b14744c9a299fb63f19f7fd7ae32ab92436d87af6de739f3fa268"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "941ea9c1bc0726f28fc44cd389b0bf8f6fafd19bf5c6704b476469a012883c3b"
+            "hash": "f2555d9277bf3a3b59a80b864b58e0824aa8279e046312f50e649be43061b03a"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-30 01:30:01 UTC",
-    "hmac": "83722182ce14559181c81688f95205795c5a18677d18d05d28ab9f19aff79722",
-    "ecdsa_sig": "3de005714fe2555bcc54d0ffb327f686f3a5c3b029fb96ece22efbde8a05a9ee13a77991c1cc922775e86306a2601c66528347e450d496fc5e589e65d6bd9848"
+    "updated_at": "2026-12-30 17:48:57 UTC",
+    "hmac": "e78f9f6b28af76347748439ff0ad9fea92c4c59a50a011a7fc53d93f6a5f8222",
+    "ecdsa_sig": "993fd66ae4198676e1794456f8070a10180de3855fa0d64505a7bc32d875809e438470cc04ea2b63b86a85609952f50dee51cd680fc63876f3b959aad1f299de"
 }

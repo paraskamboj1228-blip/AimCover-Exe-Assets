@@ -1,16 +1,16 @@
 {
     "version": "1.1.1.9",
-    "updated_at": "2026-12-30 14:45:03 UTC",
+    "updated_at": "2026-12-30 16:08:00 UTC",
     "assets": {
         "UnkCheats.so": {
-            "sha256": "c9454ac88c4ec536de5640d678bc18976b2610b1c196a42e77b3213ed8ea397a",
-            "size": 5630156,
-            "enc_sha256": "5a822100814e4c9a649b84f164bcab343d1ccf7ce5df59cd78d675481eb32b21"
+            "sha256": "8cf9e77a0a3c257d2cbac5f2a504c4ed2863948830c8f84472315e780b2ad02d",
+            "size": 3912972,
+            "enc_sha256": "0c1f22a0db4ded11618b7a34fbb7ed1bb8889d051be9d49ececba8f64b4e773f"
         },
         "UnkCheats64.so": {
-            "sha256": "936ceffd6e532675723092270f9d1cf41e3cda14ea6808a1067b7b1e3f0bf301",
-            "size": 6700960,
-            "enc_sha256": "941ea9c1bc0726f28fc44cd389b0bf8f6fafd19bf5c6704b476469a012883c3b"
+            "sha256": "0d1946444c73dff7ba95d4879d6e4631bbb997d4dc6d2acce433dec145b1afdf",
+            "size": 6858336,
+            "enc_sha256": "f2555d9277bf3a3b59a80b864b58e0824aa8279e046312f50e649be43061b03a"
         },
         "UnkStreamerEsp.dll": {
             "sha256": "3101dd3e4bdf27a7354fb04ec5ff5405339b7534afd517326d889e2c8809353e",
@@ -41,8 +41,8 @@
     "brands": {
         "akcorp": {
             "exe_name": "AkCorp.exe",
-            "exe_sha256": "6177c1d91cf3facd550515958d4d5abcec3358b3b0d5f3417a779f8cc653d006",
-            "exe_size": 4132392,
+            "exe_sha256": "a7b5dd2a811142bab09278efe2ac723f6fd694c353cc8b44eea16f7c485667b2",
+            "exe_size": 4137000,
             "manifest_path": "brands/akcorp/manifest.json"
         },
         "aquaxiters": {
@@ -131,6 +131,6 @@
         }
     },
     "auth_enc": "e2b3fdf465366b79012a77f1c7f0d75b7b911c08d4d249655cde065b18fda00c",
-    "hmac": "5d9b1cb069954fb4da60759b766fb1b8d4bc2d97837f49bfb87c6662489fd070",
-    "ecdsa_sig": "36a5455ea657caab514af397d5170a55e64e6cf4ce46228c8df867cc31256e5c0f60b61ef7792dceb7d6e3deedd2e53ec9ec0cb46b00a57a061c5f95b4e2b890"
+    "hmac": "2df739566524471eaeb4f12a7dc247def7627275a285765946efd943d06dd6ae",
+    "ecdsa_sig": "873578109e9223f86ecaf1a62485d789b627ff66faeeff79fa0775a0a9816638759a1cb750dd9b3439b45c0bb2353554c446bdeabc39b8ca243936dbc0ebe066"
 }

@@ -5,7 +5,7 @@
     "min_exe_version": "1.1.1.9",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/UnkAimCover.exe",
-    "exe_hash": "896c3b01dd3b10bfa0fd358290002dad3fedb1e5c2cf9d6b75d2531678757033",
+    "exe_hash": "97a8789f34a5ae7c792604410a4351f2694b11be4166c911a2240592b72d398e",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -13,11 +13,11 @@
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "5a822100814e4c9a649b84f164bcab343d1ccf7ce5df59cd78d675481eb32b21"
+            "hash": "44115b0e071b14744c9a299fb63f19f7fd7ae32ab92436d87af6de739f3fa268"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "941ea9c1bc0726f28fc44cd389b0bf8f6fafd19bf5c6704b476469a012883c3b"
+            "hash": "f2555d9277bf3a3b59a80b864b58e0824aa8279e046312f50e649be43061b03a"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-30 01:23:32 UTC",
-    "hmac": "303cac6b5f9cf5e0e26fb6e6c3389aa9dca647f06395d8229dc65cca28d790e1",
-    "ecdsa_sig": "f729d3d22345af6fa66a320e1b959756b9f5d947b80a697ba6ab6694e54722723be594bd173d426922bba78ff2db44845b5cc461c8c66f1220bd65d02d7feb7f"
+    "updated_at": "2026-12-30 17:38:25 UTC",
+    "hmac": "96e323d6235f423a0597950b308cc64db00c9de272fc44c67330dbb12bcdc293",
+    "ecdsa_sig": "d27078ece92ee07b513b3eb4d9867bf591f338e5e732602e65f2a0ed439df645911fff108cd8f9adde597ce99721320e75b297a76d0152ae005527bb4da66077"
 }

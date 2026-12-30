@@ -1,23 +1,23 @@
 {
     "brand": "TOXIC 999",
-    "version": "1.1.1.8",
-    "exe_version": "1.1.1.8",
-    "min_exe_version": "1.1.1.8",
+    "version": "1.1.1.9",
+    "exe_version": "1.1.1.9",
+    "min_exe_version": "1.1.1.9",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/toxic999/Toxic999.exe",
-    "exe_hash": "83e14ee2606214dc82ae8018b62526d5495aa3f9a01fe4b867dc94fd1344c838",
+    "exe_hash": "25e59f83932fe1cdcdb817e4c9a880e043ff8554decd551a67023478eb94308c",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
-            "hash": "057b5cc6c083190c676e643164323fd3bfe116c76dcd70d9f5a0c820fe51b8ee"
+            "hash": "3f4e129e33f90f39ae844efbafad773f1841b83c98e895b6d81792af0713cd4f"
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "ac377fd3796a80d0d073b9be2e3b5c22d782a7aaf6b292049c29a0326449e915"
+            "hash": "5a822100814e4c9a649b84f164bcab343d1ccf7ce5df59cd78d675481eb32b21"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "e7042d6425882424da05b410f3dc60bd1df056e3e9cf32d0348a37709fe9b530"
+            "hash": "941ea9c1bc0726f28fc44cd389b0bf8f6fafd19bf5c6704b476469a012883c3b"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 07:10:02 UTC",
-    "hmac": "c261bf8038066c04dcd7c9999456acbde0eb7d123e8ab3875c432ff9f796112b",
-    "ecdsa_sig": "1a1e21f764a010a01ff58037acbefe2a34385de444c40e90d1d8013e360937aaf80325eb49e46f652b9bda474c406d45b2c7682d195cbfc93608671fafcbbc5b"
+    "updated_at": "2026-12-30 01:30:01 UTC",
+    "hmac": "83722182ce14559181c81688f95205795c5a18677d18d05d28ab9f19aff79722",
+    "ecdsa_sig": "3de005714fe2555bcc54d0ffb327f686f3a5c3b029fb96ece22efbde8a05a9ee13a77991c1cc922775e86306a2601c66528347e450d496fc5e589e65d6bd9848"
 }

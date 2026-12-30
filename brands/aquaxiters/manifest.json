@@ -5,7 +5,7 @@
     "min_exe_version": "1.1.1.9",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/aquaxiters/AquaXiters.exe",
-    "exe_hash": "bb71a74deb00052422c7d561b0e6895f12781d7cf9f1b3dd0932a1ad8f535daa",
+    "exe_hash": "32d060792ce41fc3231b1f6edc82130a5a75de8a37596fdb2dc95e4bd27d4c0c",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -13,11 +13,11 @@
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "5a822100814e4c9a649b84f164bcab343d1ccf7ce5df59cd78d675481eb32b21"
+            "hash": "44115b0e071b14744c9a299fb63f19f7fd7ae32ab92436d87af6de739f3fa268"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "941ea9c1bc0726f28fc44cd389b0bf8f6fafd19bf5c6704b476469a012883c3b"
+            "hash": "f2555d9277bf3a3b59a80b864b58e0824aa8279e046312f50e649be43061b03a"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-30 01:35:32 UTC",
-    "hmac": "21b42acde054645c93bddfb02c5f3ecdf2aff730838f294370801b82d4c6ce02",
-    "ecdsa_sig": "745b56d82b2fa548cc764063fbf123aae954f2f280de00e7cc63617e72c567ec95ab9ba44334eb35081af5af54bef8aac7c247e555c04c332001d38e5e95e338"
+    "updated_at": "2026-12-30 17:58:26 UTC",
+    "hmac": "dea84312b24e0d272c4f29935c37536d4d5cd56ab5625c96424f70abb4d22496",
+    "ecdsa_sig": "90edd5becb159c9d26e9dd293d906edfd90108643c46b5d57826fc8beb6fef54bfab19cd257d00db67c8c6ecb4398883c2b7b9e727727e0fa3b36e65fa51ef3c"
 }

@@ -1,23 +1,23 @@
 {
     "brand": "UNK AIM COVER",
-    "version": "1.1.1.8",
-    "exe_version": "1.1.1.8",
-    "min_exe_version": "1.1.1.8",
+    "version": "1.1.1.9",
+    "exe_version": "1.1.1.9",
+    "min_exe_version": "1.1.1.9",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/UnkAimCover.exe",
-    "exe_hash": "1b52c097e3ce15550d70fd8c9ece470d939aadf7193f2917f7a3926ec5f6793c",
+    "exe_hash": "896c3b01dd3b10bfa0fd358290002dad3fedb1e5c2cf9d6b75d2531678757033",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
-            "hash": "057b5cc6c083190c676e643164323fd3bfe116c76dcd70d9f5a0c820fe51b8ee"
+            "hash": "3f4e129e33f90f39ae844efbafad773f1841b83c98e895b6d81792af0713cd4f"
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "ac377fd3796a80d0d073b9be2e3b5c22d782a7aaf6b292049c29a0326449e915"
+            "hash": "5a822100814e4c9a649b84f164bcab343d1ccf7ce5df59cd78d675481eb32b21"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "e7042d6425882424da05b410f3dc60bd1df056e3e9cf32d0348a37709fe9b530"
+            "hash": "941ea9c1bc0726f28fc44cd389b0bf8f6fafd19bf5c6704b476469a012883c3b"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 07:03:37 UTC",
-    "hmac": "0838f8fe3b40cf1fb81c1895b6bb1914de2af2f78b09fb548eb71352a02f9845",
-    "ecdsa_sig": "26facf034a2a82c06844fcaa5a9c0489bd790f02a750004b28a62fead5ea50a872f85034e5b0b6aff98fa1eaf0e2052f05a78d6c639fcd3d67634d42dbbd3dba"
+    "updated_at": "2026-12-30 01:23:32 UTC",
+    "hmac": "303cac6b5f9cf5e0e26fb6e6c3389aa9dca647f06395d8229dc65cca28d790e1",
+    "ecdsa_sig": "f729d3d22345af6fa66a320e1b959756b9f5d947b80a697ba6ab6694e54722723be594bd173d426922bba78ff2db44845b5cc461c8c66f1220bd65d02d7feb7f"
 }

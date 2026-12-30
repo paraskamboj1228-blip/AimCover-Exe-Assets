@@ -5,7 +5,7 @@
     "min_exe_version": "1.1.1.9",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/furycheats/FuryCheats.exe",
-    "exe_hash": "2164b74d7175c763c2550b5ac80b063acce83cf75c2108f8d5506efe3522856a",
+    "exe_hash": "5fceeb19ebe6ca358cdd8727e5c1adac76f6d35c8456175e45771abc4abe7a37",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -13,11 +13,11 @@
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "5a822100814e4c9a649b84f164bcab343d1ccf7ce5df59cd78d675481eb32b21"
+            "hash": "44115b0e071b14744c9a299fb63f19f7fd7ae32ab92436d87af6de739f3fa268"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "941ea9c1bc0726f28fc44cd389b0bf8f6fafd19bf5c6704b476469a012883c3b"
+            "hash": "f2555d9277bf3a3b59a80b864b58e0824aa8279e046312f50e649be43061b03a"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-30 01:36:37 UTC",
-    "hmac": "c38bb306e915fbb108ec78da009c13a4a938be2fb9217eaf6ac70f692017c648",
-    "ecdsa_sig": "5dd1bcb9da850688785516d87efa8dbdaaf276e55c7eb388846782a3d52429563675144cdbb35223a9d5e01520ef8f2a7aae9f76055251aecb54fb1b33a2333b"
+    "updated_at": "2026-12-30 18:00:37 UTC",
+    "hmac": "7e7eaf69b84aba7e514bde744e7367ad98fe9867b17dcaab189614a230bac460",
+    "ecdsa_sig": "6e0ece4430d6467157a2f400a43a14d698d7a2d9adec307fc02520d806650013e4401cbce1491369d20ff92b258315bb17aa0bf8beeec017d8a17e6f4de76763"
 }

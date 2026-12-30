@@ -1,23 +1,23 @@
 {
     "brand": "PRIME ERAA - WINEBERRY",
-    "version": "1.1.1.8",
-    "exe_version": "1.1.1.8",
-    "min_exe_version": "1.1.1.8",
+    "version": "1.1.1.9",
+    "exe_version": "1.1.1.9",
+    "min_exe_version": "1.1.1.9",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/primeera/Prime%20Era%20Wineberry.exe",
-    "exe_hash": "5a70315af0e8b9088287d724e67a0710c82d574b7780ad7577ee39eb81110c2f",
+    "exe_hash": "c1f59123e5b53d8b1b4b2598201b728d528b1a8424d163b4b47493c6dd625350",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
-            "hash": "057b5cc6c083190c676e643164323fd3bfe116c76dcd70d9f5a0c820fe51b8ee"
+            "hash": "3f4e129e33f90f39ae844efbafad773f1841b83c98e895b6d81792af0713cd4f"
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "ac377fd3796a80d0d073b9be2e3b5c22d782a7aaf6b292049c29a0326449e915"
+            "hash": "5a822100814e4c9a649b84f164bcab343d1ccf7ce5df59cd78d675481eb32b21"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "e7042d6425882424da05b410f3dc60bd1df056e3e9cf32d0348a37709fe9b530"
+            "hash": "941ea9c1bc0726f28fc44cd389b0bf8f6fafd19bf5c6704b476469a012883c3b"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 07:09:03 UTC",
-    "hmac": "6489a2c46249e9710e5365c9b3521887d9678362d82672f0b657a6e1c2bd3d09",
-    "ecdsa_sig": "62c2ca3a5e4b4390cf24e79125a1530b4f530d701e950e9e91e2c6e9405eab5fff8586fb0e923f774c4a7ee7a039a9a2b04acf0c1eac635d4b38574219385f89"
+    "updated_at": "2026-12-30 01:28:56 UTC",
+    "hmac": "739eefd63f9665c5fbb342b6e2b8281b32aec22793a4054508584e9ecb9f74ce",
+    "ecdsa_sig": "fd3d96a9bcb6b2f6b940a55ce011203486744672910915adfe7f9b0b881756abdc7e612835063df7040dfea0bafbc2ea29e0edb962a7d7ed140d70b28f0297a5"
 }

@@ -1,23 +1,23 @@
 {
     "brand": "AYUSH 999",
-    "version": "1.1.1.8",
-    "exe_version": "1.1.1.8",
-    "min_exe_version": "1.1.1.8",
+    "version": "1.1.1.9",
+    "exe_version": "1.1.1.9",
+    "min_exe_version": "1.1.1.9",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/ayush999/Ayush%20999%20Aimcover.exe",
-    "exe_hash": "3bc18f50ca7d51632e1363a4e0472b5ff3dd147de37aea7a7553022af9032522",
+    "exe_hash": "56421806fd227b5c83e69a26d807ca36f6e95d4e068a3f81b3c1e8c01d67ac42",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
-            "hash": "057b5cc6c083190c676e643164323fd3bfe116c76dcd70d9f5a0c820fe51b8ee"
+            "hash": "3f4e129e33f90f39ae844efbafad773f1841b83c98e895b6d81792af0713cd4f"
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "ac377fd3796a80d0d073b9be2e3b5c22d782a7aaf6b292049c29a0326449e915"
+            "hash": "5a822100814e4c9a649b84f164bcab343d1ccf7ce5df59cd78d675481eb32b21"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "e7042d6425882424da05b410f3dc60bd1df056e3e9cf32d0348a37709fe9b530"
+            "hash": "941ea9c1bc0726f28fc44cd389b0bf8f6fafd19bf5c6704b476469a012883c3b"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 07:05:53 UTC",
-    "hmac": "f8331cde21e1d2b7511f33297762900c658e0a89ec9e442e29bc1ccc5df5dd3c",
-    "ecdsa_sig": "94f091b9ccbcabc7eeaabcb966e999c9502ff58dc93e2deb2f5162db868e956ee2d6df9926701ed0639eff5ed1678f1b094512a3e4dc5b3d338b3d962a425c69"
+    "updated_at": "2026-12-30 01:25:41 UTC",
+    "hmac": "d23c37cbef4df10cae537be784009bff3caf17a3bf7226e3435a84f17fa690e2",
+    "ecdsa_sig": "c8bfa05353b8910bd484fab044666c4fbf8f4465dabbda8e2f21d9c43dd0895913c0ec3e66af8e89e11582e6155c9b1c4f80eb703c2968f8cdc4b6d0d012defa"
 }

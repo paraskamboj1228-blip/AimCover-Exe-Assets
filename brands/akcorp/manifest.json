@@ -5,7 +5,7 @@
     "min_exe_version": "1.1.1.9",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/akcorp/AkCorp.exe",
-    "exe_hash": "6177c1d91cf3facd550515958d4d5abcec3358b3b0d5f3417a779f8cc653d006",
+    "exe_hash": "a7b5dd2a811142bab09278efe2ac723f6fd694c353cc8b44eea16f7c485667b2",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -13,11 +13,11 @@
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "5a822100814e4c9a649b84f164bcab343d1ccf7ce5df59cd78d675481eb32b21"
+            "hash": "0c1f22a0db4ded11618b7a34fbb7ed1bb8889d051be9d49ececba8f64b4e773f"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "941ea9c1bc0726f28fc44cd389b0bf8f6fafd19bf5c6704b476469a012883c3b"
+            "hash": "f2555d9277bf3a3b59a80b864b58e0824aa8279e046312f50e649be43061b03a"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-30 14:44:56 UTC",
-    "hmac": "f58d8b8d8b1938a1615e4cf47e4b8591a5ff1b04a3557fa199f0e73ef65036b7",
-    "ecdsa_sig": "415fc7fa3efaced48c10e19f384484c6a8128369ba5612bca9400ac1d35449bde9e1512fcd0febf28307aacdae8c97e6449528e847fa555ea138c1145e7ab05d"
+    "updated_at": "2026-12-30 16:07:53 UTC",
+    "hmac": "a40f7847dfe87e970e86222dcf1d7be3d316a1c2f28cf791886cab78f1b0acd1",
+    "ecdsa_sig": "b86785e0a4e5e92bc776a3af43f810ab2051be7171b556b48322b2bf9cad44123839751ee5993cdd015a1b8044e71e6c5d6684ed1d1905789429fc421e1a7621"
 }

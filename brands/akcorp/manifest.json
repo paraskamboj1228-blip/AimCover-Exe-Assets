@@ -5,7 +5,7 @@
     "min_exe_version": "1.1.1.9",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/akcorp/AkCorp.exe",
-    "exe_hash": "c1f7283ff6e5f39784af3b5822f20af30994f7ba5484f86812b1bb05c56a97e0",
+    "exe_hash": "2ea0010d5950596db963a64d308c0001d4978bae6d5b31101dd1ceae97508355",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-30 09:54:34 UTC",
-    "hmac": "df39e657171f007151a9da1288f24161a7eab357554ee8ddfee6fc17801339ed",
-    "ecdsa_sig": "c929e01e6016d0b2056c3281dd9a9324394974cccc5bcd04fa433cc9a8a519ed599b03fb1caf4b202e30f51839c1468d32306e6b803f70ce3dc5a5f24ee7f412"
+    "updated_at": "2026-12-30 09:59:37 UTC",
+    "hmac": "9e24013ec6be12719246bc9a72c738a3242f24e26f6ed6ee6979456521deb251",
+    "ecdsa_sig": "b5b441cbb59c7108e7b9cb87ae67cf6d42ec2f0a57c1ef120c924190f248692a462253a94e8b2dd29ba6f67ac96d6f0a1cd3f6e46832ae099e78a77c3c3c3fb2"
 }

@@ -1,0 +1,46 @@
+{
+    "brand": "AK CORP",
+    "version": "1.1.1.9",
+    "exe_version": "1.1.1.9",
+    "min_exe_version": "1.1.1.9",
+    "kill_switch": false,
+    "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/akcorp/AkCorp.exe",
+    "exe_hash": "c79504e2687dfc2c776cb92c7ddaa1d3f3607f61f050eb804684552652c461fe",
+    "files": {
+        "esp": {
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
+            "hash": "3f4e129e33f90f39ae844efbafad773f1841b83c98e895b6d81792af0713cd4f"
+        },
+        "backend": {
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
+            "hash": "5a822100814e4c9a649b84f164bcab343d1ccf7ce5df59cd78d675481eb32b21"
+        },
+        "backend64": {
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
+            "hash": "941ea9c1bc0726f28fc44cd389b0bf8f6fafd19bf5c6704b476469a012883c3b"
+        },
+        "inj32": {
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
+            "hash": "2ced28979c758788624672d77790ee21d07cf27f605b4a081a450f6a8eb576f7"
+        },
+        "inj64": {
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj64_v2.enc",
+            "hash": "4cabdc370e5905b1a292d8746e5c4b532de3ff6752d0119810bf2f0b33c30959"
+        },
+        "inj64_arm64": {
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj64a_v2.enc",
+            "hash": "2924bbd322b2fd2096c60ff2afda9aa65d3c36699e9d50bbba3ddf05681e668e"
+        },
+        "stager32": {
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/stager32_v2.enc",
+            "hash": "d3b2d053291c8eba6d2332214b2a34aa73f827727fd741ad5773f128b929f644"
+        },
+        "ui": {
+            "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/ui_v2.enc",
+            "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
+        }
+    },
+    "updated_at": "2026-12-30 01:37:46 UTC",
+    "hmac": "ee82c9acb46395f44e6b31145ca73028de4b1b84b986f178f131e199739635f6",
+    "ecdsa_sig": "08c9429a86dc8e96070fa7761493698efd02525f94c9059f188577c7332b9ec792367fd2d24b4534cff68e4a7d54863b29b91cc2fea462fac2672d31ed99686a"
+}

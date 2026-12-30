@@ -1,6 +1,6 @@
 {
     "version": "1.1.1.9",
-    "updated_at": "2026-12-30 01:37:53 UTC",
+    "updated_at": "2026-12-30 09:54:40 UTC",
     "assets": {
         "UnkCheats.so": {
             "sha256": "c9454ac88c4ec536de5640d678bc18976b2610b1c196a42e77b3213ed8ea397a",
@@ -41,8 +41,8 @@
     "brands": {
         "akcorp": {
             "exe_name": "AkCorp.exe",
-            "exe_sha256": "c79504e2687dfc2c776cb92c7ddaa1d3f3607f61f050eb804684552652c461fe",
-            "exe_size": 4099624,
+            "exe_sha256": "c1f7283ff6e5f39784af3b5822f20af30994f7ba5484f86812b1bb05c56a97e0",
+            "exe_size": 4101160,
             "manifest_path": "brands/akcorp/manifest.json"
         },
         "aquaxiters": {
@@ -131,6 +131,6 @@
         }
     },
     "auth_enc": "e2b3fdf465366b79012a77f1c7f0d75b7b911c08d4d249655cde065b18fda00c",
-    "hmac": "02e4f1610bcea29a6574f6873b0723e4010cd668733192cd9f65d0b9575730a8",
-    "ecdsa_sig": "07bf7e38e73e7ca62f394b6d613eb383d7b00b86d22c9e9bf389585de2db5f257006430656b05475583a4e6dfd8f69541e1124723f2daf3bd17887958ffbed5e"
+    "hmac": "9810fc6a72fd1a0fc94bd9bd5c7eab2426d16537b92b93e3790cb1895e611163",
+    "ecdsa_sig": "3469166ec47f7b1a6944aae1fbc11b472aa2c2f1577755f2d68fe623aa12e57fbe3ba9cb4bb8d1e87ebde031ede7f27ccbdef5ed12a04d28eeedbe696754fde6"
 }

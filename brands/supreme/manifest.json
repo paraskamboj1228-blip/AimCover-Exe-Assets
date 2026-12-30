@@ -1,23 +1,23 @@
 {
     "brand": "SUPREME XITERS",
-    "version": "1.1.1.8",
-    "exe_version": "1.1.1.8",
-    "min_exe_version": "1.1.1.8",
+    "version": "1.1.1.9",
+    "exe_version": "1.1.1.9",
+    "min_exe_version": "1.1.1.9",
     "kill_switch": false,
     "exe_url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/brands/supreme/SupremeXiters.exe",
-    "exe_hash": "f9fc87e298ac55d7adecd2378a6803f21e52053c6c06cf88829c0c9e0abd07e1",
+    "exe_hash": "e90261d4abad4988018bfba2eb518c0b6c7414bfb94a7ba8466061b7adf9526c",
     "files": {
         "esp": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/esp_v2.enc",
-            "hash": "057b5cc6c083190c676e643164323fd3bfe116c76dcd70d9f5a0c820fe51b8ee"
+            "hash": "3f4e129e33f90f39ae844efbafad773f1841b83c98e895b6d81792af0713cd4f"
         },
         "backend": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be_v2.enc",
-            "hash": "ac377fd3796a80d0d073b9be2e3b5c22d782a7aaf6b292049c29a0326449e915"
+            "hash": "5a822100814e4c9a649b84f164bcab343d1ccf7ce5df59cd78d675481eb32b21"
         },
         "backend64": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/be64_v2.enc",
-            "hash": "e7042d6425882424da05b410f3dc60bd1df056e3e9cf32d0348a37709fe9b530"
+            "hash": "941ea9c1bc0726f28fc44cd389b0bf8f6fafd19bf5c6704b476469a012883c3b"
         },
         "inj32": {
             "url": "https://delicate-field-0b74.paraskamboj1228.workers.dev/cdn/r2_9f4a/inj32_v2.enc",
@@ -40,7 +40,7 @@
             "hash": "51d8842fafb713c583dd9c8ce04f1855e279719ab5c54af915ab0a27beeacf9c"
         }
     },
-    "updated_at": "2026-12-24 07:04:46 UTC",
-    "hmac": "4396a215f01319b4085028ffdf265926a1b5e5903c460070a87d2fdd7d8e3bc2",
-    "ecdsa_sig": "66b27aa4992a1cab5e6094e33b513f7671ebfbf0cb0ce1cca133faca5db367d42b1010cbc7a75ce1e0bbebaf6cbb4e1a20d3e56088395fb5b1680ae07755ceb4"
+    "updated_at": "2026-12-30 01:24:36 UTC",
+    "hmac": "1a4a0d69ff5079fbdcf3e6de8d347f6c960c738023a8cbaa17481f791448981b",
+    "ecdsa_sig": "eb67761d979bbfc6f5288e120e85322bf273ac55e157dfa4b7c914341170ad642952eb968dc8751f191925a8f5027a797732b734d796af59ff97faee8f0e133e"
 }
